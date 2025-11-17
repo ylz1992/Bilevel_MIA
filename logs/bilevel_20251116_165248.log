@@ -1,0 +1,9 @@
+Running on device: cuda
+Data split: 25000(ref) / 25000(train) | 5000(val) / 5000(nonmember)
+Loading CIFAR-10 ...
+Training images for m0: 25000
+Reference images for m1: 25000
+Validation images: 5000
+Non-member images: 5000
+Injected noise into 6250 labels
+=== Pretraining m1 on reference set ===

@@ -1,0 +1,123 @@
+Running on device: cuda
+Data split: 25000(ref) / 25000(train) | 5000(val) / 5000(nonmember)
+Loading CIFAR-10 ...
+Training images for m0: 25000
+Reference images for m1: 25000
+Validation images: 5000
+Non-member images: 5000
+Injected noise into 2500 labels
+=== Pretraining m1 on reference set ===
+  Pretrain epoch 20/30, loss=0.0972, train acc=99.59%
+  Pretrain epoch 30/30, loss=0.0284, train acc=97.80%
+m1 ref acc (on 25k ref): 97.80%
+m1 test acc (on 10k test): 53.55%
+=== Pretraining m0 on 5k clean training set ===
+  Pretrain epoch 20/30, loss=0.4801, train acc=99.78%
+  Pretrain epoch 30/30, loss=0.0000, train acc=100.00%
+m0 pretrain test acc: 41.93%
+Initial importance (clean): 0.5288
+Initial importance (noisy): 0.2379
+=== Starting bilevel training ===
+Epoch 1/30 (rho=1.10e-03, lamb=9.00e-03): f_mia=-7.3181, gvnorm=1.2686, gv_nu=1.5334, lamb_g=0.0763
+  Test acc: 38.29%, Val acc: 32.52%, clean acc:30.51
+  Importance (clean): 0.5178, (noisy): 0.3395
+Epoch 2/30 (rho=1.21e-03, lamb=8.10e-03): f_mia=-13.0011, gvnorm=1.1691, gv_nu=1.7799, lamb_g=0.0390
+  Test acc: 42.86%, Val acc: 35.40%, clean acc:30.58
+  Importance (clean): 0.5218, (noisy): 0.3040
+Epoch 3/30 (rho=1.33e-03, lamb=7.29e-03): f_mia=-37.7262, gvnorm=4.9772, gv_nu=4.2475, lamb_g=0.1396
+  Test acc: 38.89%, Val acc: 30.28%, clean acc:27.78
+  Importance (clean): 0.5223, (noisy): 0.2989
+Epoch 4/30 (rho=1.46e-03, lamb=6.56e-03): f_mia=-52.7844, gvnorm=0.3313, gv_nu=1.6681, lamb_g=0.0156
+  Test acc: 23.98%, Val acc: 18.50%, clean acc:16.52
+  Importance (clean): 0.5187, (noisy): 0.3320
+Epoch 5/30 (rho=1.61e-03, lamb=5.90e-03): f_mia=-186.5066, gvnorm=5.6853, gv_nu=23.8412, lamb_g=0.0562
+  Test acc: 18.10%, Val acc: 15.94%, clean acc:15.63
+  Importance (clean): 0.5159, (noisy): 0.3570
+Epoch 6/30 (rho=1.77e-03, lamb=5.31e-03): f_mia=-186.8981, gvnorm=0.5339, gv_nu=-2.7909, lamb_g=0.0211
+  Test acc: 13.27%, Val acc: 12.00%, clean acc:10.91
+  Importance (clean): 0.5106, (noisy): 0.3600
+Epoch 7/30 (rho=1.95e-03, lamb=4.78e-03): f_mia=1.7100, gvnorm=0.8430, gv_nu=9.2959, lamb_g=0.0212
+  Test acc: 21.85%, Val acc: 21.44%, clean acc:21.28
+  Importance (clean): 0.5153, (noisy): 0.3627
+Epoch 8/30 (rho=2.14e-03, lamb=4.30e-03): f_mia=4.0146, gvnorm=0.8353, gv_nu=0.6295, lamb_g=0.0192
+  Test acc: 24.41%, Val acc: 23.60%, clean acc:22.45
+  Importance (clean): 0.5141, (noisy): 0.3729
+Epoch 9/30 (rho=2.36e-03, lamb=3.87e-03): f_mia=2.6256, gvnorm=0.2594, gv_nu=-2.5639, lamb_g=0.0102
+  Test acc: 22.76%, Val acc: 22.42%, clean acc:21.18
+  Importance (clean): 0.5129, (noisy): 0.3839
+Epoch 10/30 (rho=2.59e-03, lamb=3.49e-03): f_mia=-17.6626, gvnorm=2.5614, gv_nu=29.6651, lamb_g=0.0211
+  Test acc: 22.75%, Val acc: 22.24%, clean acc:20.72
+  Importance (clean): 0.5114, (noisy): 0.3976
+  [MIA eval] Computing attacker metrics...
+
+  [MIA] attacker acc=0.834, auc=0.522, TPR@1%FPR=0.016
+Epoch 11/30 (rho=2.85e-03, lamb=3.14e-03): f_mia=-0.6618, gvnorm=1.4387, gv_nu=-7.1430, lamb_g=0.0156
+  Test acc: 21.68%, Val acc: 20.00%, clean acc:19.76
+  Importance (clean): 0.5111, (noisy): 0.4003
+Epoch 12/30 (rho=3.14e-03, lamb=2.82e-03): f_mia=-0.1384, gvnorm=0.2385, gv_nu=-1.6692, lamb_g=0.0065
+  Test acc: 22.28%, Val acc: 20.90%, clean acc:19.56
+  Importance (clean): 0.5102, (noisy): 0.4079
+Epoch 13/30 (rho=3.45e-03, lamb=2.54e-03): f_mia=-22.1655, gvnorm=1.5783, gv_nu=3.3026, lamb_g=0.0082
+  Test acc: 22.14%, Val acc: 19.76%, clean acc:18.43
+  Importance (clean): 0.5101, (noisy): 0.4094
+Epoch 14/30 (rho=3.80e-03, lamb=2.29e-03): f_mia=-26.9728, gvnorm=1.9526, gv_nu=-0.4227, lamb_g=0.0067
+  Test acc: 19.72%, Val acc: 17.58%, clean acc:16.79
+  Importance (clean): 0.5111, (noisy): 0.4000
+Epoch 15/30 (rho=4.18e-03, lamb=2.06e-03): f_mia=-191.4848, gvnorm=3.9700, gv_nu=-17.0320, lamb_g=0.0061
+  Test acc: 13.52%, Val acc: 12.98%, clean acc:12.39
+  Importance (clean): 0.5117, (noisy): 0.3944
+Epoch 16/30 (rho=4.59e-03, lamb=1.85e-03): f_mia=-294.9045, gvnorm=1.4404, gv_nu=-5.3026, lamb_g=0.0057
+  Test acc: 12.90%, Val acc: 12.34%, clean acc:11.97
+  Importance (clean): 0.5118, (noisy): 0.3935
+Epoch 17/30 (rho=5.05e-03, lamb=1.67e-03): f_mia=-446.8459, gvnorm=1.3108, gv_nu=-3.5228, lamb_g=0.0056
+  Test acc: 15.07%, Val acc: 14.08%, clean acc:13.96
+  Importance (clean): 0.5117, (noisy): 0.3949
+Epoch 18/30 (rho=5.56e-03, lamb=1.50e-03): f_mia=-108.8705, gvnorm=0.3296, gv_nu=-1.6118, lamb_g=0.0028
+  Test acc: 12.48%, Val acc: 12.14%, clean acc:11.96
+  Importance (clean): 0.5113, (noisy): 0.3985
+Epoch 19/30 (rho=6.12e-03, lamb=1.35e-03): f_mia=-108.1309, gvnorm=7.4247, gv_nu=-16.9862, lamb_g=0.0076
+  Test acc: 14.02%, Val acc: 13.46%, clean acc:13.48
+  Importance (clean): 0.5106, (noisy): 0.4044
+Epoch 20/30 (rho=6.73e-03, lamb=1.22e-03): f_mia=15.6699, gvnorm=12.0008, gv_nu=45.6252, lamb_g=0.0194
+  Test acc: 17.08%, Val acc: 16.28%, clean acc:16.02
+  Importance (clean): 0.4960, (noisy): 0.4150
+  [MIA eval] Computing attacker metrics...
+
+                                                                                    
+  [MIA] attacker acc=0.834, auc=0.524, TPR@1%FPR=0.012
+Epoch 21/30 (rho=7.40e-03, lamb=1.09e-03): f_mia=-406.9547, gvnorm=8.7147, gv_nu=-20.0264, lamb_g=0.0110
+  Test acc: 14.29%, Val acc: 13.46%, clean acc:13.16
+  Importance (clean): 0.4940, (noisy): 0.4312
+Epoch 22/30 (rho=8.14e-03, lamb=9.85e-04): f_mia=-2.8593, gvnorm=3.1340, gv_nu=68.9661, lamb_g=0.0069
+  Test acc: 11.10%, Val acc: 10.80%, clean acc:10.60
+  Importance (clean): 0.5049, (noisy): 0.4555
+Epoch 23/30 (rho=8.95e-03, lamb=8.86e-04): f_mia=-5.6146, gvnorm=9.8541, gv_nu=138.1473, lamb_g=0.0224
+  Test acc: 10.08%, Val acc: 9.58%, clean acc:9.55
+  Importance (clean): 0.4683, (noisy): 0.4231
+Epoch 24/30 (rho=9.85e-03, lamb=7.98e-04): f_mia=-702.5768, gvnorm=2.6438, gv_nu=7.3159, lamb_g=0.0049
+  Test acc: 14.50%, Val acc: 14.08%, clean acc:13.77
+  Importance (clean): 0.4694, (noisy): 0.4270
+Epoch 25/30 (rho=1.08e-02, lamb=7.18e-04): f_mia=-707.0081, gvnorm=89586.6875, gv_nu=-852.1371, lamb_g=0.3899
+  Test acc: 10.91%, Val acc: 10.44%, clean acc:10.39
+  Importance (clean): 0.4780, (noisy): 0.4402
+Epoch 26/30 (rho=1.19e-02, lamb=6.46e-04): f_mia=-24.8803, gvnorm=306.7222, gv_nu=2458.7986, lamb_g=0.0108
+  Test acc: 15.40%, Val acc: 14.96%, clean acc:15.89
+  Importance (clean): 0.5045, (noisy): 0.4593
+Epoch 27/30 (rho=1.31e-02, lamb=5.81e-04): f_mia=-36.1335, gvnorm=189.2823, gv_nu=-3393.8345, lamb_g=0.0170
+  Test acc: 16.84%, Val acc: 16.14%, clean acc:16.75
+  Importance (clean): 0.4053, (noisy): 0.3880
+Epoch 28/30 (rho=1.44e-02, lamb=5.23e-04): f_mia=-0.2460, gvnorm=150.7732, gv_nu=2619.4873, lamb_g=0.0173
+  Test acc: 17.52%, Val acc: 17.32%, clean acc:17.40
+  Importance (clean): 0.4675, (noisy): 0.4517
+Epoch 29/30 (rho=1.59e-02, lamb=4.71e-04): f_mia=-67.5350, gvnorm=295.1366, gv_nu=760.3533, lamb_g=0.0167
+  Test acc: 17.94%, Val acc: 17.96%, clean acc:18.39
+  Importance (clean): 0.4793, (noisy): 0.4628
+Epoch 30/30 (rho=1.74e-02, lamb=4.24e-04): f_mia=31.8496, gvnorm=104.2896, gv_nu=511.0883, lamb_g=0.0077
+  Test acc: 15.07%, Val acc: 14.78%, clean acc:15.61
+  Importance (clean): 0.4844, (noisy): 0.4684
+  [MIA eval] Computing attacker metrics...
+
+                                                                                    
+  [MIA] attacker acc=0.835, auc=0.501, TPR@1%FPR=0.004
+=== Bilevel training finished ===
+Final test accuracy: 15.07%

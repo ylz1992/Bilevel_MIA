@@ -1,0 +1,39 @@
+Running on device: cuda
+Data split: 25000(ref) / 25000(train) | 5000(val) / 5000(nonmember)
+Loading CIFAR-10 ...
+Training images for m0: 25000
+Reference images for m1: 25000
+Validation images: 5000
+Non-member images: 5000
+Injected noise into 2500 labels
+=== Pretraining m1 on reference set ===
+  Pretrain epoch 20/30, loss=0.0827, train acc=98.58%
+  Pretrain epoch 30/30, loss=0.0622, train acc=98.62%
+m1 ref acc (on 25k ref): 98.62%
+m1 test acc (on 10k test): 53.61%
+=== Pretraining m0 on 5k clean training set ===
+  Pretrain epoch 20/30, loss=1.0465, train acc=99.70%
+  Pretrain epoch 30/30, loss=0.0006, train acc=100.00%
+m0 pretrain test acc: 43.11%
+Initial importance (clean): 0.5314
+Initial importance (noisy): 0.2480
+=== Starting bilevel training ===
+/pytorch/aten/src/ATen/native/cuda/ScatterGatherKernel.cu:144: operator(): block: [0,0,0], thread: [0,0,0] Assertion `idx_dim >= 0 && idx_dim < index_size && "index out of bounds"` failed.
+Traceback (most recent call last):
+  File "/home/yzhou/Bilevel_MIA/cifar_bilevel.py", line 305, in <module>
+    f_mia_val, gvnorm, gv_nu, lamb_g = trainer.update(
+                                       ^^^^^^^^^^^^^^^
+  File "/home/yzhou/Bilevel_MIA/bilevel_penalty.py", line 148, in update
+    h_lower.backward()
+  File "/home/yzhou/anaconda3/envs/bilevel/lib/python3.11/site-packages/torch/_tensor.py", line 626, in backward
+    torch.autograd.backward(
+  File "/home/yzhou/anaconda3/envs/bilevel/lib/python3.11/site-packages/torch/autograd/__init__.py", line 347, in backward
+    _engine_run_backward(
+  File "/home/yzhou/anaconda3/envs/bilevel/lib/python3.11/site-packages/torch/autograd/graph.py", line 823, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: CUDA error: device-side assert triggered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
