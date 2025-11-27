@@ -26,7 +26,7 @@ class Attacker(nn.Module):
         return x
 
 
-def train_attacker(attacker, train_loader, test_loader, device, epochs=20):
+def train_attacker(attacker, train_loader, test_loader, device, epochs=10):
     criterion = nn.BCELoss()
     optimizer = torch.optim.Adam(attacker.parameters(), lr=1e-3)
 

@@ -1,0 +1,1718 @@
+1, original penalty 2 classes, no warmup
+
+Epoch 1/30 (rho=1.10e-02, lamb=9.00e-03): f=0.4693, gvnorm=0.0102, gv_nu=0.0092, lamb_g=0.0066
+  Test Acc: 67.25%, Val Acc: 70.55%
+  Importance (Clean): 0.5382, Importance (Noisy): 0.3855
+Epoch 2/30 (rho=1.21e-02, lamb=8.10e-03): f=0.3779, gvnorm=0.0109, gv_nu=0.0018, lamb_g=0.0048
+  Test Acc: 71.30%, Val Acc: 80.20%
+  Importance (Clean): 0.5534, Importance (Noisy): 0.3399
+Epoch 3/30 (rho=1.33e-02, lamb=7.29e-03): f=0.2659, gvnorm=0.0164, gv_nu=-0.0023, lamb_g=0.0034
+  Test Acc: 72.50%, Val Acc: 85.25%
+  Importance (Clean): 0.5481, Importance (Noisy): 0.2909
+Epoch 4/30 (rho=1.46e-02, lamb=6.56e-03): f=0.2089, gvnorm=0.0235, gv_nu=0.0095, lamb_g=0.0026
+  Test Acc: 73.30%, Val Acc: 87.20%
+  Importance (Clean): 0.5433, Importance (Noisy): 0.2733
+Epoch 5/30 (rho=1.61e-02, lamb=5.90e-03): f=0.1727, gvnorm=0.0310, gv_nu=-0.0201, lamb_g=0.0028
+  Test Acc: 73.05%, Val Acc: 91.05%
+  Importance (Clean): 0.5466, Importance (Noisy): 0.2747
+Epoch 6/30 (rho=1.77e-02, lamb=5.31e-03): f=0.1479, gvnorm=0.0265, gv_nu=-0.0165, lamb_g=0.0018
+  Test Acc: 74.90%, Val Acc: 92.70%
+  Importance (Clean): 0.5487, Importance (Noisy): 0.2771
+Epoch 7/30 (rho=1.95e-02, lamb=4.78e-03): f=0.1306, gvnorm=0.0277, gv_nu=-0.0044, lamb_g=0.0016
+  Test Acc: 77.05%, Val Acc: 94.60%
+  Importance (Clean): 0.5494, Importance (Noisy): 0.2795
+Epoch 8/30 (rho=2.14e-02, lamb=4.30e-03): f=0.1024, gvnorm=0.0240, gv_nu=-0.0098, lamb_g=0.0015
+  Test Acc: 75.85%, Val Acc: 95.10%
+  Importance (Clean): 0.5506, Importance (Noisy): 0.2813
+Epoch 9/30 (rho=2.36e-02, lamb=3.87e-03): f=0.1192, gvnorm=0.0326, gv_nu=-0.0049, lamb_g=0.0016
+  Test Acc: 74.85%, Val Acc: 95.90%
+  Importance (Clean): 0.5516, Importance (Noisy): 0.2831
+Epoch 10/30 (rho=2.59e-02, lamb=3.49e-03): f=0.1022, gvnorm=0.0372, gv_nu=-0.0298, lamb_g=0.0010
+  Test Acc: 76.75%, Val Acc: 97.45%
+  Importance (Clean): 0.5532, Importance (Noisy): 0.2851
+Epoch 11/30 (rho=2.85e-02, lamb=3.14e-03): f=0.0941, gvnorm=0.0479, gv_nu=-0.0057, lamb_g=0.0010
+  Test Acc: 77.05%, Val Acc: 97.25%
+  Importance (Clean): 0.5546, Importance (Noisy): 0.2870
+Epoch 12/30 (rho=3.14e-02, lamb=2.82e-03): f=0.0895, gvnorm=0.0376, gv_nu=-0.0172, lamb_g=0.0009
+  Test Acc: 74.90%, Val Acc: 98.30%
+  Importance (Clean): 0.5561, Importance (Noisy): 0.2876
+Epoch 13/30 (rho=3.45e-02, lamb=2.54e-03): f=0.0996, gvnorm=0.0411, gv_nu=-0.0162, lamb_g=0.0008
+  Test Acc: 75.20%, Val Acc: 97.95%
+  Importance (Clean): 0.5574, Importance (Noisy): 0.2876
+Epoch 14/30 (rho=3.80e-02, lamb=2.29e-03): f=0.0990, gvnorm=0.0442, gv_nu=-0.0351, lamb_g=0.0008
+  Test Acc: 76.85%, Val Acc: 98.80%
+  Importance (Clean): 0.5596, Importance (Noisy): 0.2886
+Epoch 15/30 (rho=4.18e-02, lamb=2.06e-03): f=0.0953, gvnorm=0.0562, gv_nu=-0.0309, lamb_g=0.0006
+  Test Acc: 76.60%, Val Acc: 98.90%
+  Importance (Clean): 0.5618, Importance (Noisy): 0.2895
+Epoch 16/30 (rho=4.59e-02, lamb=1.85e-03): f=0.0861, gvnorm=0.0667, gv_nu=-0.0209, lamb_g=0.0006
+  Test Acc: 77.10%, Val Acc: 98.90%
+  Importance (Clean): 0.5639, Importance (Noisy): 0.2907
+Epoch 17/30 (rho=5.05e-02, lamb=1.67e-03): f=0.0817, gvnorm=0.0481, gv_nu=-0.0236, lamb_g=0.0005
+  Test Acc: 77.40%, Val Acc: 98.60%
+  Importance (Clean): 0.5659, Importance (Noisy): 0.2921
+Epoch 18/30 (rho=5.56e-02, lamb=1.50e-03): f=0.1142, gvnorm=0.0728, gv_nu=-0.0524, lamb_g=0.0005
+  Test Acc: 77.25%, Val Acc: 99.35%
+  Importance (Clean): 0.5691, Importance (Noisy): 0.2928
+Epoch 19/30 (rho=6.12e-02, lamb=1.35e-03): f=0.0968, gvnorm=0.0517, gv_nu=-0.0286, lamb_g=0.0004
+  Test Acc: 77.75%, Val Acc: 99.45%
+  Importance (Clean): 0.5689, Importance (Noisy): 0.2933
+Epoch 20/30 (rho=6.73e-02, lamb=1.22e-03): f=0.0978, gvnorm=0.0516, gv_nu=-0.0471, lamb_g=0.0003
+  Test Acc: 76.40%, Val Acc: 99.00%
+  Importance (Clean): 0.5566, Importance (Noisy): 0.2581
+Epoch 21/30 (rho=7.40e-02, lamb=1.09e-03): f=0.1068, gvnorm=0.0466, gv_nu=0.0080, lamb_g=0.0004
+  Test Acc: 77.35%, Val Acc: 99.65%
+  Importance (Clean): 0.5541, Importance (Noisy): 0.2415
+Epoch 22/30 (rho=8.14e-02, lamb=9.85e-04): f=0.1165, gvnorm=0.0522, gv_nu=-0.0158, lamb_g=0.0003
+  Test Acc: 77.60%, Val Acc: 99.70%
+  Importance (Clean): 0.5587, Importance (Noisy): 0.2437
+Epoch 23/30 (rho=8.95e-02, lamb=8.86e-04): f=0.1013, gvnorm=0.0632, gv_nu=-0.0433, lamb_g=0.0003
+  Test Acc: 76.85%, Val Acc: 98.90%
+  Importance (Clean): 0.5613, Importance (Noisy): 0.2477
+Epoch 24/30 (rho=9.85e-02, lamb=7.98e-04): f=0.1045, gvnorm=0.0434, gv_nu=-0.0191, lamb_g=0.0002
+  Test Acc: 77.50%, Val Acc: 99.30%
+  Importance (Clean): 0.5667, Importance (Noisy): 0.2496
+Epoch 25/30 (rho=1.08e-01, lamb=7.18e-04): f=0.0861, gvnorm=0.0813, gv_nu=-0.0558, lamb_g=0.0002
+  Test Acc: 78.15%, Val Acc: 99.10%
+  Importance (Clean): 0.5709, Importance (Noisy): 0.2510
+Epoch 26/30 (rho=1.19e-01, lamb=6.46e-04): f=0.1083, gvnorm=0.0626, gv_nu=-0.0052, lamb_g=0.0002
+  Test Acc: 78.75%, Val Acc: 98.95%
+  Importance (Clean): 0.5756, Importance (Noisy): 0.2540
+Epoch 27/30 (rho=1.31e-01, lamb=5.81e-04): f=0.0872, gvnorm=0.0693, gv_nu=-0.0275, lamb_g=0.0002
+  Test Acc: 77.40%, Val Acc: 99.55%
+  Importance (Clean): 0.5781, Importance (Noisy): 0.2571
+Epoch 28/30 (rho=1.44e-01, lamb=5.23e-04): f=0.0995, gvnorm=0.0719, gv_nu=-0.0203, lamb_g=0.0002
+  Test Acc: 77.50%, Val Acc: 99.35%
+  Importance (Clean): 0.5804, Importance (Noisy): 0.2588
+Epoch 29/30 (rho=1.59e-01, lamb=4.71e-04): f=0.1141, gvnorm=0.0751, gv_nu=-0.0212, lamb_g=0.0002
+  Test Acc: 77.60%, Val Acc: 99.90%
+  Importance (Clean): 0.5638, Importance (Noisy): 0.2337
+Epoch 30/30 (rho=1.74e-01, lamb=4.24e-04): f=0.1019, gvnorm=0.0772, gv_nu=-0.0233, lamb_g=0.0001
+  Test Acc: 77.80%, Val Acc: 99.40%
+  Importance (Clean): 0.5637, Importance (Noisy): 0.2328
+
+
+==============================================================================
+
+2,approxGrad n=1
+
+
+Epoch 0/99 noise=2000 f=0.6937 g=0.6933 h=0.0010
+  Test Acc:  50.00%
+  Train Acc: 50.06%
+  Val Acc:   49.75%
+  mean importance=0.5000, clean=0.5000, noisy=0.5000
+Epoch 1/99 noise=2000 f=0.6917 g=0.6927 h=0.0021
+  Test Acc:  50.00%
+  Train Acc: 50.06%
+  Val Acc:   49.75%
+  mean importance=0.5000, clean=0.5000, noisy=0.5000
+Epoch 2/99 noise=2000 f=0.6884 g=0.6931 h=0.0046
+  Test Acc:  50.00%
+  Train Acc: 50.06%
+  Val Acc:   49.75%
+  mean importance=0.5000, clean=0.5000, noisy=0.5000
+Epoch 3/99 noise=2000 f=0.6885 g=0.6935 h=0.0019
+  Test Acc:  57.75%
+  Train Acc: 56.01%
+  Val Acc:   56.10%
+  mean importance=0.5000, clean=0.5000, noisy=0.5001
+Epoch 4/99 noise=2000 f=0.6856 g=0.6925 h=0.0075
+  Test Acc:  58.65%
+  Train Acc: 56.05%
+  Val Acc:   56.85%
+  mean importance=0.5000, clean=0.4999, noisy=0.5003
+Epoch 5/99 noise=2000 f=0.6799 g=0.6859 h=0.0138
+  Test Acc:  59.25%
+  Train Acc: 58.94%
+  Val Acc:   57.95%
+  mean importance=0.5000, clean=0.4999, noisy=0.5003
+Epoch 6/99 noise=2000 f=0.6842 g=0.6866 h=0.0077
+  Test Acc:  59.45%
+  Train Acc: 57.81%
+  Val Acc:   58.60%
+  mean importance=0.5000, clean=0.4999, noisy=0.5004
+Epoch 7/99 noise=2000 f=0.6783 g=0.6885 h=0.0150
+  Test Acc:  62.95%
+  Train Acc: 62.00%
+  Val Acc:   61.70%
+  mean importance=0.5000, clean=0.4998, noisy=0.5007
+Epoch 8/99 noise=2000 f=0.6913 g=0.6859 h=0.0458
+  Test Acc:  57.90%
+  Train Acc: 57.16%
+  Val Acc:   56.60%
+  mean importance=0.5000, clean=0.4996, noisy=0.5012
+Epoch 9/99 noise=2000 f=0.6838 g=0.6928 h=0.0105
+  Test Acc:  61.00%
+  Train Acc: 60.04%
+  Val Acc:   59.60%
+  mean importance=0.5000, clean=0.4996, noisy=0.5013
+Epoch 10/99 noise=2000 f=0.6714 g=0.6846 h=0.0126
+  Test Acc:  63.15%
+  Train Acc: 62.00%
+  Val Acc:   61.15%
+  mean importance=0.5000, clean=0.4994, noisy=0.5017
+Epoch 11/99 noise=2000 f=0.6673 g=0.6802 h=0.0191
+  Test Acc:  64.60%
+  Train Acc: 63.55%
+  Val Acc:   62.05%
+  mean importance=0.5000, clean=0.4993, noisy=0.5022
+Epoch 12/99 noise=2000 f=0.6694 g=0.6818 h=0.0247
+  Test Acc:  64.60%
+  Train Acc: 63.12%
+  Val Acc:   62.00%
+  mean importance=0.5000, clean=0.4992, noisy=0.5023
+Epoch 13/99 noise=2000 f=0.6745 g=0.6894 h=0.0213
+  Test Acc:  59.60%
+  Train Acc: 59.25%
+  Val Acc:   58.90%
+  mean importance=0.5000, clean=0.4993, noisy=0.5022
+Epoch 14/99 noise=2000 f=0.6771 g=0.6809 h=0.0108
+  Test Acc:  62.30%
+  Train Acc: 62.35%
+  Val Acc:   61.80%
+  mean importance=0.5000, clean=0.4993, noisy=0.5022
+Epoch 15/99 noise=2000 f=0.6726 g=0.6787 h=0.0297
+  Test Acc:  65.30%
+  Train Acc: 65.21%
+  Val Acc:   63.75%
+  mean importance=0.5000, clean=0.4991, noisy=0.5026
+Epoch 16/99 noise=2000 f=0.6417 g=0.6741 h=0.1347
+  Test Acc:  66.20%
+  Train Acc: 66.44%
+  Val Acc:   65.85%
+  mean importance=0.5000, clean=0.4991, noisy=0.5026
+Epoch 17/99 noise=2000 f=0.6635 g=0.6726 h=0.1364
+  Test Acc:  67.70%
+  Train Acc: 68.25%
+  Val Acc:   66.55%
+  mean importance=0.5000, clean=0.4993, noisy=0.5020
+Epoch 18/99 noise=2000 f=0.6518 g=0.6750 h=0.0657
+  Test Acc:  66.45%
+  Train Acc: 66.44%
+  Val Acc:   66.30%
+  mean importance=0.5000, clean=0.4994, noisy=0.5018
+Epoch 19/99 noise=2000 f=0.6520 g=0.6721 h=0.0556
+  Test Acc:  66.95%
+  Train Acc: 66.25%
+  Val Acc:   66.30%
+  mean importance=0.5000, clean=0.4995, noisy=0.5016
+Epoch 20/99 noise=2000 f=0.6416 g=0.6627 h=0.0595
+  Test Acc:  70.10%
+  Train Acc: 69.56%
+  Val Acc:   69.45%
+  mean importance=0.5000, clean=0.4994, noisy=0.5017
+Epoch 21/99 noise=2000 f=0.6148 g=0.6727 h=0.0905
+  Test Acc:  70.40%
+  Train Acc: 69.92%
+  Val Acc:   69.55%
+  mean importance=0.5000, clean=0.4993, noisy=0.5020
+Epoch 22/99 noise=2000 f=0.6384 g=0.6662 h=0.1536
+  Test Acc:  70.00%
+  Train Acc: 70.05%
+  Val Acc:   70.60%
+  mean importance=0.5000, clean=0.4993, noisy=0.5021
+Epoch 23/99 noise=2000 f=0.6413 g=0.6739 h=0.0569
+  Test Acc:  69.60%
+  Train Acc: 69.08%
+  Val Acc:   70.05%
+  mean importance=0.5000, clean=0.4994, noisy=0.5018
+Epoch 24/99 noise=2000 f=0.6213 g=0.6598 h=0.0699
+  Test Acc:  71.00%
+  Train Acc: 71.60%
+  Val Acc:   71.30%
+  mean importance=0.5000, clean=0.4995, noisy=0.5015
+Epoch 25/99 noise=2000 f=0.6156 g=0.6506 h=0.1132
+  Test Acc:  70.30%
+  Train Acc: 71.90%
+  Val Acc:   71.10%
+  mean importance=0.5000, clean=0.4997, noisy=0.5010
+Epoch 26/99 noise=2000 f=0.6157 g=0.6491 h=0.1869
+  Test Acc:  70.90%
+  Train Acc: 70.97%
+  Val Acc:   70.10%
+  mean importance=0.5000, clean=0.4999, noisy=0.5002
+Epoch 27/99 noise=2000 f=0.6064 g=0.6443 h=0.1120
+  Test Acc:  69.85%
+  Train Acc: 70.74%
+  Val Acc:   70.70%
+  mean importance=0.5000, clean=0.5002, noisy=0.4995
+Epoch 28/99 noise=2000 f=0.6213 g=0.6536 h=0.0896
+  Test Acc:  71.45%
+  Train Acc: 72.70%
+  Val Acc:   72.05%
+  mean importance=0.5000, clean=0.5004, noisy=0.4989
+Epoch 29/99 noise=2000 f=0.6102 g=0.6561 h=0.2018
+  Test Acc:  71.90%
+  Train Acc: 72.95%
+  Val Acc:   72.20%
+  mean importance=0.5000, clean=0.5005, noisy=0.4984
+Epoch 30/99 noise=2000 f=0.6151 g=0.6469 h=0.0739
+  Test Acc:  71.80%
+  Train Acc: 73.16%
+  Val Acc:   72.40%
+  mean importance=0.5000, clean=0.5007, noisy=0.4980
+Epoch 31/99 noise=2000 f=0.6102 g=0.6332 h=0.1909
+  Test Acc:  72.50%
+  Train Acc: 73.49%
+  Val Acc:   73.60%
+  mean importance=0.5000, clean=0.5009, noisy=0.4974
+Epoch 32/99 noise=2000 f=0.6096 g=0.6376 h=0.2743
+  Test Acc:  71.70%
+  Train Acc: 73.61%
+  Val Acc:   72.85%
+  mean importance=0.5000, clean=0.5011, noisy=0.4967
+Epoch 33/99 noise=2000 f=0.6164 g=0.6618 h=0.1637
+  Test Acc:  72.30%
+  Train Acc: 73.44%
+  Val Acc:   71.80%
+  mean importance=0.5000, clean=0.5014, noisy=0.4959
+Epoch 34/99 noise=2000 f=0.5915 g=0.6740 h=0.2053
+  Test Acc:  71.80%
+  Train Acc: 74.10%
+  Val Acc:   72.75%
+  mean importance=0.5000, clean=0.5016, noisy=0.4952
+Epoch 35/99 noise=2000 f=0.5806 g=0.6446 h=0.6633
+  Test Acc:  73.05%
+  Train Acc: 74.94%
+  Val Acc:   73.75%
+  mean importance=0.5000, clean=0.5018, noisy=0.4945
+Epoch 36/99 noise=2000 f=0.6090 g=0.6606 h=0.5270
+  Test Acc:  73.25%
+  Train Acc: 75.10%
+  Val Acc:   73.45%
+  mean importance=0.5000, clean=0.5021, noisy=0.4936
+Epoch 37/99 noise=2000 f=0.6201 g=0.6332 h=0.2324
+  Test Acc:  71.15%
+  Train Acc: 72.64%
+  Val Acc:   71.80%
+  mean importance=0.5000, clean=0.5024, noisy=0.4929
+Epoch 38/99 noise=2000 f=0.5912 g=0.6414 h=0.2227
+  Test Acc:  72.85%
+  Train Acc: 75.90%
+  Val Acc:   74.25%
+  mean importance=0.5000, clean=0.5025, noisy=0.4925
+Epoch 39/99 noise=2000 f=0.5891 g=0.6357 h=0.4010
+  Test Acc:  73.35%
+  Train Acc: 75.38%
+  Val Acc:   72.30%
+  mean importance=0.5000, clean=0.5027, noisy=0.4920
+Epoch 40/99 noise=2000 f=0.5867 g=0.6642 h=0.1656
+  Test Acc:  73.65%
+  Train Acc: 75.49%
+  Val Acc:   73.15%
+  mean importance=0.5000, clean=0.5028, noisy=0.4917
+Epoch 41/99 noise=2000 f=0.5716 g=0.6146 h=0.1743
+  Test Acc:  72.95%
+  Train Acc: 75.91%
+  Val Acc:   73.35%
+  mean importance=0.5000, clean=0.5029, noisy=0.4913
+Epoch 42/99 noise=2000 f=0.5667 g=0.6174 h=0.2981
+  Test Acc:  73.00%
+  Train Acc: 76.36%
+  Val Acc:   74.00%
+  mean importance=0.5000, clean=0.5030, noisy=0.4909
+Epoch 43/99 noise=2000 f=0.5929 g=0.6548 h=0.8422
+  Test Acc:  73.65%
+  Train Acc: 76.14%
+  Val Acc:   73.70%
+  mean importance=0.5000, clean=0.5032, noisy=0.4905
+Epoch 44/99 noise=2000 f=0.5783 g=0.6212 h=0.4295
+  Test Acc:  73.15%
+  Train Acc: 76.53%
+  Val Acc:   74.35%
+  mean importance=0.5000, clean=0.5033, noisy=0.4901
+Epoch 45/99 noise=2000 f=0.5828 g=0.6457 h=0.3665
+  Test Acc:  72.55%
+  Train Acc: 75.19%
+  Val Acc:   72.75%
+  mean importance=0.5000, clean=0.5034, noisy=0.4898
+Epoch 46/99 noise=2000 f=0.5948 g=0.6220 h=0.2261
+  Test Acc:  73.50%
+  Train Acc: 75.69%
+  Val Acc:   72.45%
+  mean importance=0.5000, clean=0.5035, noisy=0.4896
+Epoch 47/99 noise=2000 f=0.5736 g=0.6020 h=0.2792
+  Test Acc:  73.65%
+  Train Acc: 77.05%
+  Val Acc:   73.55%
+  mean importance=0.5000, clean=0.5035, noisy=0.4894
+Epoch 48/99 noise=2000 f=0.5746 g=0.6357 h=0.5653
+  Test Acc:  73.45%
+  Train Acc: 77.42%
+  Val Acc:   74.05%
+  mean importance=0.5000, clean=0.5036, noisy=0.4891
+Epoch 49/99 noise=2000 f=0.5485 g=0.6382 h=0.6222
+  Test Acc:  72.90%
+  Train Acc: 77.08%
+  Val Acc:   73.90%
+  mean importance=0.5000, clean=0.5037, noisy=0.4888
+Epoch 50/99 noise=2000 f=0.5856 g=0.6021 h=0.2430
+  Test Acc:  73.75%
+  Train Acc: 76.79%
+  Val Acc:   73.50%
+  mean importance=0.5000, clean=0.5038, noisy=0.4885
+Epoch 51/99 noise=2000 f=0.5688 g=0.6220 h=0.5878
+  Test Acc:  74.85%
+  Train Acc: 77.85%
+  Val Acc:   73.75%
+  mean importance=0.5000, clean=0.5039, noisy=0.4882
+Epoch 52/99 noise=2000 f=0.5680 g=0.5962 h=0.3185
+  Test Acc:  74.95%
+  Train Acc: 77.60%
+  Val Acc:   74.20%
+  mean importance=0.5000, clean=0.5041, noisy=0.4878
+Epoch 53/99 noise=2000 f=0.5924 g=0.6274 h=0.4044
+  Test Acc:  74.05%
+  Train Acc: 77.74%
+  Val Acc:   73.55%
+  mean importance=0.5000, clean=0.5041, noisy=0.4876
+Epoch 54/99 noise=2000 f=0.5864 g=0.6322 h=0.4270
+  Test Acc:  74.65%
+  Train Acc: 77.66%
+  Val Acc:   74.45%
+  mean importance=0.5000, clean=0.5042, noisy=0.4873
+Epoch 55/99 noise=2000 f=0.5615 g=0.6376 h=1.1917
+  Test Acc:  74.40%
+  Train Acc: 78.39%
+  Val Acc:   74.20%
+  mean importance=0.5000, clean=0.5043, noisy=0.4870
+Epoch 56/99 noise=2000 f=0.5663 g=0.6125 h=0.4488
+  Test Acc:  74.30%
+  Train Acc: 78.36%
+  Val Acc:   74.30%
+  mean importance=0.5000, clean=0.5044, noisy=0.4868
+Epoch 57/99 noise=2000 f=0.5912 g=0.5991 h=0.4583
+  Test Acc:  74.70%
+  Train Acc: 77.60%
+  Val Acc:   73.65%
+  mean importance=0.5000, clean=0.5045, noisy=0.4865
+Epoch 58/99 noise=2000 f=0.5847 g=0.6251 h=0.2744
+  Test Acc:  74.60%
+  Train Acc: 78.12%
+  Val Acc:   73.25%
+  mean importance=0.5000, clean=0.5046, noisy=0.4863
+Epoch 59/99 noise=2000 f=0.5810 g=0.6050 h=0.6449
+  Test Acc:  74.40%
+  Train Acc: 77.38%
+  Val Acc:   73.70%
+  mean importance=0.5000, clean=0.5046, noisy=0.4861
+Epoch 60/99 noise=2000 f=0.5738 g=0.5956 h=0.6376
+  Test Acc:  75.20%
+  Train Acc: 78.39%
+  Val Acc:   74.20%
+  mean importance=0.5000, clean=0.5047, noisy=0.4860
+Epoch 61/99 noise=2000 f=0.5638 g=0.5816 h=0.4651
+  Test Acc:  74.75%
+  Train Acc: 78.67%
+  Val Acc:   73.90%
+  mean importance=0.5000, clean=0.5047, noisy=0.4858
+Epoch 62/99 noise=2000 f=0.5454 g=0.5768 h=1.3475
+  Test Acc:  75.20%
+  Train Acc: 78.65%
+  Val Acc:   73.35%
+  mean importance=0.5000, clean=0.5048, noisy=0.4857
+Epoch 63/99 noise=2000 f=0.5592 g=0.6295 h=0.8907
+  Test Acc:  75.15%
+  Train Acc: 78.76%
+  Val Acc:   74.20%
+  mean importance=0.5000, clean=0.5048, noisy=0.4856
+Epoch 64/99 noise=2000 f=0.5719 g=0.6068 h=1.1504
+  Test Acc:  75.20%
+  Train Acc: 78.64%
+  Val Acc:   73.40%
+  mean importance=0.5000, clean=0.5049, noisy=0.4854
+Epoch 65/99 noise=2000 f=0.5942 g=0.6141 h=2.6953
+  Test Acc:  74.80%
+  Train Acc: 77.83%
+  Val Acc:   73.70%
+  mean importance=0.5000, clean=0.5049, noisy=0.4853
+Epoch 66/99 noise=2000 f=0.5647 g=0.6258 h=1.3349
+  Test Acc:  74.85%
+  Train Acc: 78.26%
+  Val Acc:   74.20%
+  mean importance=0.5000, clean=0.5049, noisy=0.4852
+Epoch 67/99 noise=2000 f=0.5578 g=0.5767 h=1.1643
+  Test Acc:  74.95%
+  Train Acc: 78.54%
+  Val Acc:   74.50%
+  mean importance=0.5000, clean=0.5050, noisy=0.4850
+Epoch 68/99 noise=2000 f=0.5826 g=0.5817 h=1.2142
+  Test Acc:  74.25%
+  Train Acc: 77.21%
+  Val Acc:   74.30%
+  mean importance=0.5000, clean=0.5050, noisy=0.4849
+Epoch 69/99 noise=2000 f=0.5676 g=0.5906 h=0.3415
+  Test Acc:  75.10%
+  Train Acc: 78.28%
+  Val Acc:   74.25%
+  mean importance=0.5000, clean=0.5051, noisy=0.4848
+Epoch 70/99 noise=2000 f=0.5630 g=0.5943 h=0.5053
+  Test Acc:  75.40%
+  Train Acc: 78.92%
+  Val Acc:   73.95%
+  mean importance=0.5000, clean=0.5051, noisy=0.4847
+Epoch 71/99 noise=2000 f=0.5712 g=0.5982 h=0.6709
+  Test Acc:  75.05%
+  Train Acc: 78.78%
+  Val Acc:   74.25%
+  mean importance=0.5000, clean=0.5051, noisy=0.4846
+Epoch 72/99 noise=2000 f=0.5686 g=0.5868 h=0.5392
+  Test Acc:  74.40%
+  Train Acc: 77.97%
+  Val Acc:   74.35%
+  mean importance=0.5000, clean=0.5052, noisy=0.4844
+Epoch 73/99 noise=2000 f=0.5324 g=0.5981 h=0.6677
+  Test Acc:  73.85%
+  Train Acc: 77.40%
+  Val Acc:   74.00%
+  mean importance=0.5000, clean=0.5052, noisy=0.4843
+Epoch 74/99 noise=2000 f=0.5920 g=0.5898 h=0.5272
+  Test Acc:  74.30%
+  Train Acc: 77.49%
+  Val Acc:   74.00%
+  mean importance=0.5000, clean=0.5053, noisy=0.4842
+Epoch 75/99 noise=2000 f=0.5606 g=0.5903 h=0.8466
+  Test Acc:  74.60%
+  Train Acc: 78.50%
+  Val Acc:   73.95%
+  mean importance=0.5000, clean=0.5053, noisy=0.4841
+Epoch 76/99 noise=2000 f=0.5938 g=0.5522 h=1.0730
+  Test Acc:  74.75%
+  Train Acc: 77.69%
+  Val Acc:   74.10%
+  mean importance=0.5000, clean=0.5053, noisy=0.4840
+Epoch 77/99 noise=2000 f=0.5768 g=0.6248 h=1.5113
+  Test Acc:  74.65%
+  Train Acc: 77.72%
+  Val Acc:   73.25%
+  mean importance=0.5000, clean=0.5054, noisy=0.4839
+Epoch 78/99 noise=2000 f=0.6199 g=0.6050 h=0.9751
+  Test Acc:  74.85%
+  Train Acc: 78.78%
+  Val Acc:   73.65%
+  mean importance=0.5000, clean=0.5054, noisy=0.4838
+Epoch 79/99 noise=2000 f=0.5624 g=0.6028 h=1.0626
+  Test Acc:  74.40%
+  Train Acc: 79.38%
+  Val Acc:   74.60%
+  mean importance=0.5000, clean=0.5054, noisy=0.4837
+Epoch 80/99 noise=2000 f=0.5751 g=0.6059 h=1.1242
+  Test Acc:  74.85%
+  Train Acc: 78.55%
+  Val Acc:   73.45%
+  mean importance=0.5000, clean=0.5055, noisy=0.4836
+Epoch 81/99 noise=2000 f=0.5516 g=0.5750 h=0.5526
+  Test Acc:  75.10%
+  Train Acc: 79.53%
+  Val Acc:   74.05%
+  mean importance=0.5000, clean=0.5055, noisy=0.4836
+Epoch 82/99 noise=2000 f=0.5823 g=0.5808 h=0.5467
+  Test Acc:  74.55%
+  Train Acc: 79.72%
+  Val Acc:   74.25%
+  mean importance=0.5000, clean=0.5055, noisy=0.4835
+Epoch 83/99 noise=2000 f=0.5480 g=0.5881 h=0.4901
+  Test Acc:  74.70%
+  Train Acc: 78.61%
+  Val Acc:   74.05%
+  mean importance=0.5000, clean=0.5055, noisy=0.4835
+Epoch 84/99 noise=2000 f=0.5840 g=0.5925 h=1.1497
+  Test Acc:  74.75%
+  Train Acc: 78.76%
+  Val Acc:   74.10%
+  mean importance=0.5000, clean=0.5055, noisy=0.4834
+Epoch 85/99 noise=2000 f=0.5593 g=0.5830 h=0.8212
+  Test Acc:  74.95%
+  Train Acc: 78.86%
+  Val Acc:   73.60%
+  mean importance=0.5000, clean=0.5055, noisy=0.4833
+Epoch 86/99 noise=2000 f=0.5990 g=0.5944 h=0.6381
+  Test Acc:  75.15%
+  Train Acc: 79.16%
+  Val Acc:   73.80%
+  mean importance=0.5000, clean=0.5056, noisy=0.4833
+Epoch 87/99 noise=2000 f=0.5624 g=0.5928 h=0.5994
+  Test Acc:  74.95%
+  Train Acc: 79.51%
+  Val Acc:   73.80%
+  mean importance=0.5000, clean=0.5056, noisy=0.4832
+Epoch 88/99 noise=2000 f=0.5685 g=0.5697 h=0.5401
+  Test Acc:  74.70%
+  Train Acc: 79.06%
+  Val Acc:   73.75%
+  mean importance=0.5000, clean=0.5056, noisy=0.4832
+Epoch 89/99 noise=2000 f=0.5506 g=0.5756 h=0.7333
+  Test Acc:  75.20%
+  Train Acc: 79.60%
+  Val Acc:   73.60%
+  mean importance=0.5000, clean=0.5056, noisy=0.4831
+Epoch 90/99 noise=2000 f=0.5812 g=0.5431 h=0.5805
+  Test Acc:  74.90%
+  Train Acc: 79.34%
+  Val Acc:   73.55%
+  mean importance=0.5000, clean=0.5056, noisy=0.4831
+Epoch 91/99 noise=2000 f=0.5775 g=0.5578 h=0.8230
+  Test Acc:  75.05%
+  Train Acc: 78.79%
+  Val Acc:   73.35%
+  mean importance=0.5000, clean=0.5057, noisy=0.4830
+Epoch 92/99 noise=2000 f=0.5766 g=0.5971 h=0.5788
+  Test Acc:  75.35%
+  Train Acc: 79.65%
+  Val Acc:   73.90%
+  mean importance=0.5000, clean=0.5057, noisy=0.4830
+Epoch 93/99 noise=2000 f=0.5894 g=0.5914 h=1.0353
+  Test Acc:  75.30%
+  Train Acc: 79.40%
+  Val Acc:   74.05%
+  mean importance=0.5000, clean=0.5057, noisy=0.4829
+Epoch 94/99 noise=2000 f=0.5923 g=0.5856 h=1.0015
+  Test Acc:  75.45%
+  Train Acc: 79.78%
+  Val Acc:   74.40%
+  mean importance=0.5000, clean=0.5057, noisy=0.4828
+Epoch 95/99 noise=2000 f=0.6221 g=0.5930 h=0.6979
+  Test Acc:  75.10%
+  Train Acc: 79.06%
+  Val Acc:   73.55%
+  mean importance=0.5000, clean=0.5057, noisy=0.4828
+Epoch 96/99 noise=2000 f=0.5926 g=0.5948 h=0.7767
+  Test Acc:  75.05%
+  Train Acc: 79.31%
+  Val Acc:   73.30%
+  mean importance=0.5000, clean=0.5058, noisy=0.4827
+Epoch 97/99 noise=2000 f=0.5722 g=0.6158 h=1.9152
+  Test Acc:  74.40%
+  Train Acc: 78.26%
+  Val Acc:   73.30%
+  mean importance=0.5000, clean=0.5058, noisy=0.4827
+Epoch 98/99 noise=2000 f=0.5813 g=0.5895 h=0.8282
+  Test Acc:  75.05%
+  Train Acc: 79.06%
+  Val Acc:   73.60%
+  mean importance=0.5000, clean=0.5058, noisy=0.4827
+Epoch 99/99 noise=2000 f=0.5807 g=0.5984 h=1.5945
+  Test Acc:  75.20%
+  Train Acc: 79.41%
+  Val Acc:   73.90%
+  mean importance=0.5000, clean=0.5058, noisy=0.4826
+     
+
+
+=========================================================
+3,modified penalty
+
+Epoch 1/30 (rho=1.10e-02, lamb=9.00e-03): f=-0.0702, gvnorm=0.0000, gv_nu=-0.0006, lamb_g=0.0069
+  Test Acc: 58.10%, Val Acc: 56.00% (Test CE: 0.6806, Val CE: 0.6844)
+  Importance (Clean): 0.5040, Importance (Noisy): 0.4880
+Epoch 2/30 (rho=1.21e-02, lamb=8.10e-03): f=-0.0631, gvnorm=0.0127, gv_nu=-0.0122, lamb_g=0.0052
+  Test Acc: 62.65%, Val Acc: 63.40% (Test CE: 0.6458, Val CE: 0.6447)
+  Importance (Clean): 0.5073, Importance (Noisy): 0.4782
+Epoch 3/30 (rho=1.33e-02, lamb=7.29e-03): f=-0.1464, gvnorm=0.0054, gv_nu=0.0166, lamb_g=0.0043
+  Test Acc: 61.15%, Val Acc: 61.80% (Test CE: 0.6725, Val CE: 0.6758)
+  Importance (Clean): 0.5082, Importance (Noisy): 0.4754
+Epoch 4/30 (rho=1.46e-02, lamb=6.56e-03): f=-0.1129, gvnorm=0.0033, gv_nu=0.0190, lamb_g=0.0044
+  Test Acc: 61.35%, Val Acc: 60.75% (Test CE: 0.6509, Val CE: 0.6568)
+  Importance (Clean): 0.5094, Importance (Noisy): 0.4717
+Epoch 5/30 (rho=1.61e-02, lamb=5.90e-03): f=-0.2110, gvnorm=0.0043, gv_nu=0.0015, lamb_g=0.0031
+  Test Acc: 59.85%, Val Acc: 57.95% (Test CE: 0.7300, Val CE: 0.7535)
+  Importance (Clean): 0.5039, Importance (Noisy): 0.4636
+Epoch 6/30 (rho=1.77e-02, lamb=5.31e-03): f=-0.0791, gvnorm=0.0023, gv_nu=0.0124, lamb_g=0.0035
+  Test Acc: 65.50%, Val Acc: 65.55% (Test CE: 0.6140, Val CE: 0.6254)
+  Importance (Clean): 0.5012, Importance (Noisy): 0.4638
+Epoch 7/30 (rho=1.95e-02, lamb=4.78e-03): f=-0.2029, gvnorm=0.0074, gv_nu=-0.0042, lamb_g=0.0030
+  Test Acc: 65.65%, Val Acc: 64.05% (Test CE: 0.6343, Val CE: 0.6439)
+  Importance (Clean): 0.5054, Importance (Noisy): 0.4685
+Epoch 8/30 (rho=2.14e-02, lamb=4.30e-03): f=-0.2096, gvnorm=0.0056, gv_nu=0.0046, lamb_g=0.0027
+  Test Acc: 63.65%, Val Acc: 63.65% (Test CE: 0.6430, Val CE: 0.6486)
+  Importance (Clean): 0.5079, Importance (Noisy): 0.4706
+Epoch 9/30 (rho=2.36e-02, lamb=3.87e-03): f=-0.1822, gvnorm=0.0043, gv_nu=0.0041, lamb_g=0.0025
+  Test Acc: 65.70%, Val Acc: 64.30% (Test CE: 0.6179, Val CE: 0.6284)
+  Importance (Clean): 0.5089, Importance (Noisy): 0.4714
+Epoch 10/30 (rho=2.59e-02, lamb=3.49e-03): f=-0.1821, gvnorm=0.0095, gv_nu=-0.0040, lamb_g=0.0021
+  Test Acc: 67.20%, Val Acc: 63.95% (Test CE: 0.6315, Val CE: 0.6730)
+  Importance (Clean): 0.5091, Importance (Noisy): 0.4721
+Epoch 11/30 (rho=2.85e-02, lamb=3.14e-03): f=-0.2176, gvnorm=0.0119, gv_nu=-0.0112, lamb_g=0.0018
+  Test Acc: 66.55%, Val Acc: 62.90% (Test CE: 0.6554, Val CE: 0.6816)
+  Importance (Clean): 0.5091, Importance (Noisy): 0.4728
+Epoch 12/30 (rho=3.14e-02, lamb=2.82e-03): f=-0.2564, gvnorm=0.0160, gv_nu=-0.0046, lamb_g=0.0017
+  Test Acc: 65.00%, Val Acc: 63.15% (Test CE: 0.6401, Val CE: 0.6947)
+  Importance (Clean): 0.5090, Importance (Noisy): 0.4731
+Epoch 13/30 (rho=3.45e-02, lamb=2.54e-03): f=-0.2040, gvnorm=0.0162, gv_nu=-0.0101, lamb_g=0.0015
+  Test Acc: 66.90%, Val Acc: 66.00% (Test CE: 0.6364, Val CE: 0.6723)
+  Importance (Clean): 0.5090, Importance (Noisy): 0.4724
+Epoch 14/30 (rho=3.80e-02, lamb=2.29e-03): f=-0.2474, gvnorm=0.0184, gv_nu=-0.0036, lamb_g=0.0013
+  Test Acc: 64.75%, Val Acc: 63.65% (Test CE: 0.6793, Val CE: 0.7111)
+  Importance (Clean): 0.5076, Importance (Noisy): 0.4720
+Epoch 15/30 (rho=4.18e-02, lamb=2.06e-03): f=-0.2293, gvnorm=0.0184, gv_nu=0.0025, lamb_g=0.0012
+  Test Acc: 65.65%, Val Acc: 64.55% (Test CE: 0.6469, Val CE: 0.6516)
+  Importance (Clean): 0.5074, Importance (Noisy): 0.4720
+Epoch 16/30 (rho=4.59e-02, lamb=1.85e-03): f=-0.3056, gvnorm=0.0188, gv_nu=-0.0045, lamb_g=0.0010
+  Test Acc: 64.65%, Val Acc: 64.25% (Test CE: 0.6619, Val CE: 0.6954)
+  Importance (Clean): 0.5081, Importance (Noisy): 0.4724
+Epoch 17/30 (rho=5.05e-02, lamb=1.67e-03): f=-0.3004, gvnorm=0.0269, gv_nu=-0.0113, lamb_g=0.0009
+  Test Acc: 64.60%, Val Acc: 64.15% (Test CE: 0.6632, Val CE: 0.6802)
+  Importance (Clean): 0.5085, Importance (Noisy): 0.4725
+Epoch 18/30 (rho=5.56e-02, lamb=1.50e-03): f=-0.2666, gvnorm=0.0337, gv_nu=-0.0191, lamb_g=0.0009
+  Test Acc: 65.55%, Val Acc: 64.55% (Test CE: 0.6474, Val CE: 0.6737)
+  Importance (Clean): 0.5087, Importance (Noisy): 0.4732
+Epoch 19/30 (rho=6.12e-02, lamb=1.35e-03): f=-0.2363, gvnorm=0.0366, gv_nu=-0.0159, lamb_g=0.0008
+  Test Acc: 63.30%, Val Acc: 63.05% (Test CE: 0.6723, Val CE: 0.6867)
+  Importance (Clean): 0.5088, Importance (Noisy): 0.4736
+Epoch 20/30 (rho=6.73e-02, lamb=1.22e-03): f=-0.3181, gvnorm=0.0305, gv_nu=-0.0095, lamb_g=0.0007
+  Test Acc: 68.30%, Val Acc: 67.15% (Test CE: 0.6421, Val CE: 0.6673)
+  Importance (Clean): 0.5086, Importance (Noisy): 0.4741
+Epoch 21/30 (rho=7.40e-02, lamb=1.09e-03): f=-0.3369, gvnorm=0.0399, gv_nu=-0.0043, lamb_g=0.0006
+  Test Acc: 66.85%, Val Acc: 66.55% (Test CE: 0.6519, Val CE: 0.6667)
+  Importance (Clean): 0.5085, Importance (Noisy): 0.4741
+Epoch 22/30 (rho=8.14e-02, lamb=9.85e-04): f=-0.2984, gvnorm=0.0423, gv_nu=-0.0158, lamb_g=0.0005
+  Test Acc: 65.15%, Val Acc: 63.80% (Test CE: 0.6949, Val CE: 0.7159)
+  Importance (Clean): 0.5074, Importance (Noisy): 0.4756
+Epoch 23/30 (rho=8.95e-02, lamb=8.86e-04): f=-0.2967, gvnorm=0.0403, gv_nu=-0.0183, lamb_g=0.0005
+  Test Acc: 64.40%, Val Acc: 64.50% (Test CE: 0.6600, Val CE: 0.6783)
+  Importance (Clean): 0.5077, Importance (Noisy): 0.4761
+Epoch 24/30 (rho=9.85e-02, lamb=7.98e-04): f=-0.2986, gvnorm=0.0326, gv_nu=0.0029, lamb_g=0.0004
+  Test Acc: 64.85%, Val Acc: 65.65% (Test CE: 0.6462, Val CE: 0.6552)
+  Importance (Clean): 0.5076, Importance (Noisy): 0.4771
+Epoch 25/30 (rho=1.08e-01, lamb=7.18e-04): f=-0.2606, gvnorm=0.0339, gv_nu=-0.0109, lamb_g=0.0004
+  Test Acc: 64.80%, Val Acc: 65.75% (Test CE: 0.6285, Val CE: 0.6274)
+  Importance (Clean): 0.5077, Importance (Noisy): 0.4768
+Epoch 26/30 (rho=1.19e-01, lamb=6.46e-04): f=-0.2825, gvnorm=0.0351, gv_nu=-0.0029, lamb_g=0.0003
+  Test Acc: 65.05%, Val Acc: 64.25% (Test CE: 0.6669, Val CE: 0.6787)
+  Importance (Clean): 0.5069, Importance (Noisy): 0.4754
+Epoch 27/30 (rho=1.31e-01, lamb=5.81e-04): f=-0.3046, gvnorm=0.0542, gv_nu=-0.0076, lamb_g=0.0003
+  Test Acc: 67.75%, Val Acc: 66.00% (Test CE: 0.6350, Val CE: 0.6523)
+  Importance (Clean): 0.5075, Importance (Noisy): 0.4741
+Epoch 28/30 (rho=1.44e-01, lamb=5.23e-04): f=-0.2714, gvnorm=0.0732, gv_nu=-0.0582, lamb_g=0.0003
+  Test Acc: 67.50%, Val Acc: 66.70% (Test CE: 0.6230, Val CE: 0.6466)
+  Importance (Clean): 0.5083, Importance (Noisy): 0.4729
+Epoch 29/30 (rho=1.59e-01, lamb=4.71e-04): f=-0.2231, gvnorm=0.0648, gv_nu=-0.0372, lamb_g=0.0003
+  Test Acc: 66.25%, Val Acc: 66.35% (Test CE: 0.6274, Val CE: 0.6477)
+  Importance (Clean): 0.5080, Importance (Noisy): 0.4759
+Epoch 30/30 (rho=1.74e-01, lamb=4.24e-04): f=-0.2902, gvnorm=0.0595, gv_nu=-0.0211, lamb_g=0.0002
+  Test Acc: 65.05%, Val Acc: 66.05% (Test CE: 0.6294, Val CE: 0.6265)
+  Importance (Clean): 0.5071, Importance (Noisy): 0.4737
+
+
+=========================================================
+  4, modified approxGrad n=10
+  Loaded 8000 training images, 2000 validation images.
+Injected noise into 2000 training labels.
+--- Starting Pre-training on Validation Set ---
+  Pre-train Epoch 50/101, Loss: 0.2297, Val Acc: 96.60%
+  Pre-train Epoch 100/101, Loss: 0.0000, Val Acc: 100.00%
+  Pre-train Epoch 101/101, Loss: 0.0000, Val Acc: 100.00%
+--- Pre-training Done. Test Acc: 74.30% ---
+--- Skipping importance warm start (uniform 0.5 weights) ---
+--- Starting Bilevel Training ---
+Epoch 0/99 noise=2000 f=-1.0018 g=0.6458 h=0.4694
+  Test Acc:  64.95%
+  Train Acc: 67.01%
+  Val Acc:   68.85%
+  mean importance=0.5000, clean=0.5000, noisy=0.4999
+Epoch 1/99 noise=2000 f=-1.5221 g=0.6653 h=3.0409
+  Test Acc:  63.15%
+  Train Acc: 66.25%
+  Val Acc:   65.85%
+  mean importance=0.5000, clean=0.5000, noisy=0.4999
+Epoch 2/99 noise=2000 f=-1.1633 g=0.6424 h=0.3702
+  Test Acc:  68.50%
+  Train Acc: 68.79%
+  Val Acc:   71.45%
+  mean importance=0.5000, clean=0.5000, noisy=0.5000
+Epoch 3/99 noise=2000 f=-1.1088 g=0.5758 h=4.4602
+  Test Acc:  69.75%
+  Train Acc: 71.66%
+  Val Acc:   72.15%
+  mean importance=0.5000, clean=0.4999, noisy=0.5002
+Epoch 4/99 noise=2000 f=-1.4010 g=0.6239 h=0.3932
+  Test Acc:  66.35%
+  Train Acc: 70.24%
+  Val Acc:   71.45%
+  mean importance=0.5000, clean=0.4999, noisy=0.5004
+Epoch 5/99 noise=2000 f=-0.9582 g=0.6214 h=0.7367
+  Test Acc:  69.40%
+  Train Acc: 70.25%
+  Val Acc:   71.30%
+  mean importance=0.5000, clean=0.4998, noisy=0.5007
+Epoch 6/99 noise=2000 f=-1.0207 g=0.6513 h=0.3519
+  Test Acc:  72.35%
+  Train Acc: 72.64%
+  Val Acc:   72.30%
+  mean importance=0.5000, clean=0.4996, noisy=0.5011
+Epoch 7/99 noise=2000 f=-0.9700 g=0.6051 h=0.9836
+  Test Acc:  72.40%
+  Train Acc: 72.04%
+  Val Acc:   72.95%
+  mean importance=0.5000, clean=0.4995, noisy=0.5014
+Epoch 8/99 noise=2000 f=-1.1913 g=0.6292 h=0.5023
+  Test Acc:  68.55%
+  Train Acc: 69.79%
+  Val Acc:   70.00%
+  mean importance=0.5000, clean=0.4995, noisy=0.5015
+Epoch 9/99 noise=2000 f=-1.0596 g=0.6035 h=0.9472
+  Test Acc:  71.05%
+  Train Acc: 71.04%
+  Val Acc:   72.45%
+  mean importance=0.5000, clean=0.4996, noisy=0.5013
+Epoch 10/99 noise=2000 f=-1.3329 g=0.6444 h=0.4139
+  Test Acc:  68.95%
+  Train Acc: 69.99%
+  Val Acc:   70.95%
+  mean importance=0.5000, clean=0.4996, noisy=0.5012
+Epoch 11/99 noise=2000 f=-1.3863 g=0.5926 h=0.8496
+  Test Acc:  70.30%
+  Train Acc: 70.58%
+  Val Acc:   71.40%
+  mean importance=0.5000, clean=0.4996, noisy=0.5011
+Epoch 12/99 noise=2000 f=-0.8240 g=0.6035 h=0.3410
+  Test Acc:  72.90%
+  Train Acc: 72.99%
+  Val Acc:   75.95%
+  mean importance=0.5000, clean=0.4997, noisy=0.5009
+Epoch 13/99 noise=2000 f=-0.9517 g=0.6312 h=0.3329
+  Test Acc:  66.95%
+  Train Acc: 67.39%
+  Val Acc:   68.35%
+  mean importance=0.5000, clean=0.4998, noisy=0.5006
+Epoch 14/99 noise=2000 f=-1.1345 g=0.5513 h=0.5464
+  Test Acc:  75.70%
+  Train Acc: 75.65%
+  Val Acc:   74.80%
+  mean importance=0.5000, clean=0.4999, noisy=0.5004
+Epoch 15/99 noise=2000 f=-1.4252 g=0.5911 h=0.7211
+  Test Acc:  74.25%
+  Train Acc: 75.00%
+  Val Acc:   73.65%
+  mean importance=0.5000, clean=0.4999, noisy=0.5003
+Epoch 16/99 noise=2000 f=-0.8345 g=0.5903 h=0.5501
+  Test Acc:  73.70%
+  Train Acc: 74.40%
+  Val Acc:   73.40%
+  mean importance=0.5000, clean=0.5000, noisy=0.4999
+Epoch 17/99 noise=2000 f=-1.3654 g=0.5630 h=0.5174
+  Test Acc:  73.30%
+  Train Acc: 74.79%
+  Val Acc:   74.50%
+  mean importance=0.5000, clean=0.5001, noisy=0.4996
+Epoch 18/99 noise=2000 f=-1.1005 g=0.5622 h=0.8273
+  Test Acc:  72.45%
+  Train Acc: 72.81%
+  Val Acc:   72.55%
+  mean importance=0.5000, clean=0.5002, noisy=0.4993
+Epoch 19/99 noise=2000 f=-1.0300 g=0.5802 h=0.7871
+  Test Acc:  72.80%
+  Train Acc: 74.34%
+  Val Acc:   72.60%
+  mean importance=0.5000, clean=0.5003, noisy=0.4992
+Epoch 20/99 noise=2000 f=-0.9353 g=0.6141 h=0.7341
+  Test Acc:  75.75%
+  Train Acc: 76.83%
+  Val Acc:   75.70%
+  mean importance=0.5000, clean=0.5003, noisy=0.4991
+Epoch 21/99 noise=2000 f=-0.9837 g=0.5484 h=0.5180
+  Test Acc:  75.35%
+  Train Acc: 77.16%
+  Val Acc:   75.80%
+  mean importance=0.5000, clean=0.5004, noisy=0.4989
+Epoch 22/99 noise=2000 f=-1.1246 g=0.5703 h=0.4117
+  Test Acc:  74.35%
+  Train Acc: 75.49%
+  Val Acc:   74.00%
+  mean importance=0.5000, clean=0.5004, noisy=0.4987
+Epoch 23/99 noise=2000 f=-1.0259 g=0.5802 h=0.4586
+  Test Acc:  76.00%
+  Train Acc: 78.62%
+  Val Acc:   77.10%
+  mean importance=0.5000, clean=0.5005, noisy=0.4985
+Epoch 24/99 noise=2000 f=-1.3248 g=0.5899 h=0.3903
+  Test Acc:  74.40%
+  Train Acc: 76.66%
+  Val Acc:   75.30%
+  mean importance=0.5000, clean=0.5005, noisy=0.4984
+Epoch 25/99 noise=2000 f=-1.2137 g=0.5485 h=0.9467
+  Test Acc:  75.20%
+  Train Acc: 78.14%
+  Val Acc:   76.25%
+  mean importance=0.5000, clean=0.5006, noisy=0.4983
+Epoch 26/99 noise=2000 f=-1.0469 g=0.5517 h=0.7456
+  Test Acc:  74.80%
+  Train Acc: 76.71%
+  Val Acc:   74.05%
+  mean importance=0.5000, clean=0.5006, noisy=0.4981
+Epoch 27/99 noise=2000 f=-0.7606 g=0.5728 h=0.6155
+  Test Acc:  75.55%
+  Train Acc: 77.56%
+  Val Acc:   73.60%
+  mean importance=0.5000, clean=0.5006, noisy=0.4981
+Epoch 28/99 noise=2000 f=-1.3517 g=0.5817 h=0.3770
+  Test Acc:  75.80%
+  Train Acc: 79.26%
+  Val Acc:   76.75%
+  mean importance=0.5000, clean=0.5007, noisy=0.4980
+Epoch 29/99 noise=2000 f=-1.4479 g=0.5604 h=0.4433
+  Test Acc:  75.35%
+  Train Acc: 77.70%
+  Val Acc:   75.00%
+  mean importance=0.5000, clean=0.5007, noisy=0.4978
+Epoch 30/99 noise=2000 f=-1.3829 g=0.5094 h=0.7765
+  Test Acc:  74.60%
+  Train Acc: 77.79%
+  Val Acc:   73.75%
+  mean importance=0.5000, clean=0.5007, noisy=0.4978
+Epoch 31/99 noise=2000 f=-1.1380 g=0.5216 h=0.5702
+  Test Acc:  75.90%
+  Train Acc: 78.83%
+  Val Acc:   75.20%
+  mean importance=0.5000, clean=0.5008, noisy=0.4977
+Epoch 32/99 noise=2000 f=-1.3463 g=0.5113 h=0.8351
+  Test Acc:  73.75%
+  Train Acc: 77.88%
+  Val Acc:   74.90%
+  mean importance=0.5000, clean=0.5008, noisy=0.4976
+Epoch 33/99 noise=2000 f=-0.8061 g=0.5047 h=1.3378
+  Test Acc:  74.20%
+  Train Acc: 77.83%
+  Val Acc:   73.25%
+  mean importance=0.5000, clean=0.5008, noisy=0.4975
+Epoch 34/99 noise=2000 f=-1.4828 g=0.4655 h=1.1188
+  Test Acc:  74.20%
+  Train Acc: 78.19%
+  Val Acc:   73.25%
+  mean importance=0.5000, clean=0.5008, noisy=0.4975
+Epoch 35/99 noise=2000 f=-1.1263 g=0.4684 h=1.0115
+  Test Acc:  73.95%
+  Train Acc: 78.15%
+  Val Acc:   73.75%
+  mean importance=0.5000, clean=0.5008, noisy=0.4976
+Epoch 36/99 noise=2000 f=-1.2898 g=0.4766 h=1.1616
+  Test Acc:  74.10%
+  Train Acc: 78.39%
+  Val Acc:   74.95%
+  mean importance=0.5000, clean=0.5008, noisy=0.4976
+Epoch 37/99 noise=2000 f=-1.1267 g=0.4572 h=1.3687
+  Test Acc:  72.45%
+  Train Acc: 76.12%
+  Val Acc:   71.95%
+  mean importance=0.5000, clean=0.5008, noisy=0.4977
+Epoch 38/99 noise=2000 f=-1.0077 g=0.4824 h=1.7376
+  Test Acc:  71.50%
+  Train Acc: 76.58%
+  Val Acc:   71.10%
+  mean importance=0.5000, clean=0.5008, noisy=0.4977
+Epoch 39/99 noise=2000 f=-1.2771 g=0.4867 h=1.7522
+  Test Acc:  74.00%
+  Train Acc: 77.46%
+  Val Acc:   73.05%
+  mean importance=0.5000, clean=0.5007, noisy=0.4978
+Epoch 40/99 noise=2000 f=-1.4843 g=0.4325 h=2.0650
+  Test Acc:  72.15%
+  Train Acc: 77.25%
+  Val Acc:   71.45%
+  mean importance=0.5000, clean=0.5007, noisy=0.4979
+Epoch 41/99 noise=2000 f=-1.6028 g=0.4826 h=1.9018
+  Test Acc:  73.00%
+  Train Acc: 78.11%
+  Val Acc:   74.05%
+  mean importance=0.5000, clean=0.5007, noisy=0.4979
+Epoch 42/99 noise=2000 f=-0.9766 g=0.4492 h=3.8549
+  Test Acc:  72.40%
+  Train Acc: 77.34%
+  Val Acc:   71.85%
+  mean importance=0.5000, clean=0.5007, noisy=0.4980
+Epoch 43/99 noise=2000 f=-0.9543 g=0.4275 h=3.2077
+  Test Acc:  72.30%
+  Train Acc: 77.10%
+  Val Acc:   71.75%
+  mean importance=0.5000, clean=0.5006, noisy=0.4981
+Epoch 44/99 noise=2000 f=-0.9090 g=0.4200 h=4.8865
+  Test Acc:  73.15%
+  Train Acc: 77.24%
+  Val Acc:   71.75%
+  mean importance=0.5000, clean=0.5006, noisy=0.4981
+Epoch 45/99 noise=2000 f=-0.8488 g=0.4190 h=3.4186
+  Test Acc:  71.50%
+  Train Acc: 76.15%
+  Val Acc:   69.40%
+  mean importance=0.5000, clean=0.5006, noisy=0.4982
+Epoch 46/99 noise=2000 f=-1.0862 g=0.4319 h=4.3877
+  Test Acc:  72.40%
+  Train Acc: 76.15%
+  Val Acc:   70.20%
+  mean importance=0.5000, clean=0.5006, noisy=0.4983
+Epoch 47/99 noise=2000 f=-1.0907 g=0.4023 h=3.4733
+  Test Acc:  72.00%
+  Train Acc: 76.45%
+  Val Acc:   70.20%
+  mean importance=0.5000, clean=0.5006, noisy=0.4983
+Epoch 48/99 noise=2000 f=-1.3106 g=0.3962 h=3.1844
+  Test Acc:  71.25%
+  Train Acc: 75.64%
+  Val Acc:   70.75%
+  mean importance=0.5000, clean=0.5005, noisy=0.4984
+Epoch 49/99 noise=2000 f=-1.1607 g=0.4010 h=5.1426
+  Test Acc:  72.00%
+  Train Acc: 76.50%
+  Val Acc:   71.20%
+  mean importance=0.5000, clean=0.5005, noisy=0.4985
+Epoch 50/99 noise=2000 f=-0.8874 g=0.3792 h=3.5800
+  Test Acc:  72.20%
+  Train Acc: 76.12%
+  Val Acc:   70.50%
+  mean importance=0.5000, clean=0.5005, noisy=0.4985
+Epoch 51/99 noise=2000 f=-0.7651 g=0.3855 h=4.9940
+  Test Acc:  70.65%
+  Train Acc: 75.88%
+  Val Acc:   69.75%
+  mean importance=0.5000, clean=0.5005, noisy=0.4985
+Epoch 52/99 noise=2000 f=-0.8584 g=0.3415 h=7.1873
+  Test Acc:  69.45%
+  Train Acc: 75.70%
+  Val Acc:   69.80%
+  mean importance=0.5000, clean=0.5005, noisy=0.4986
+Epoch 53/99 noise=2000 f=-0.9602 g=0.3467 h=6.4409
+  Test Acc:  71.35%
+  Train Acc: 76.21%
+  Val Acc:   70.75%
+  mean importance=0.5000, clean=0.5005, noisy=0.4986
+Epoch 54/99 noise=2000 f=-0.7246 g=0.3509 h=7.4882
+  Test Acc:  71.15%
+  Train Acc: 75.54%
+  Val Acc:   69.45%
+  mean importance=0.5000, clean=0.5004, noisy=0.4987
+Epoch 55/99 noise=2000 f=-0.7118 g=0.3255 h=10.0472
+  Test Acc:  69.45%
+  Train Acc: 75.70%
+  Val Acc:   68.85%
+  mean importance=0.5000, clean=0.5004, noisy=0.4987
+Epoch 56/99 noise=2000 f=-1.2890 g=0.3324 h=11.9748
+  Test Acc:  70.50%
+  Train Acc: 75.00%
+  Val Acc:   69.25%
+  mean importance=0.5000, clean=0.5004, noisy=0.4988
+Epoch 57/99 noise=2000 f=-1.0392 g=0.3545 h=14.6182
+  Test Acc:  71.30%
+  Train Acc: 75.53%
+  Val Acc:   68.90%
+  mean importance=0.5000, clean=0.5004, noisy=0.4988
+Epoch 58/99 noise=2000 f=-0.9927 g=0.3386 h=16.8465
+  Test Acc:  71.15%
+  Train Acc: 75.46%
+  Val Acc:   68.55%
+  mean importance=0.5000, clean=0.5004, noisy=0.4989
+Epoch 59/99 noise=2000 f=-1.0644 g=0.3097 h=11.5358
+  Test Acc:  70.00%
+  Train Acc: 75.31%
+  Val Acc:   68.55%
+  mean importance=0.5000, clean=0.5004, noisy=0.4989
+Epoch 60/99 noise=2000 f=-0.6811 g=0.2992 h=18.6006
+  Test Acc:  69.55%
+  Train Acc: 75.49%
+  Val Acc:   68.50%
+  mean importance=0.5000, clean=0.5004, noisy=0.4989
+Epoch 61/99 noise=2000 f=-0.8863 g=0.2851 h=27.2026
+  Test Acc:  69.70%
+  Train Acc: 75.42%
+  Val Acc:   69.45%
+  mean importance=0.5000, clean=0.5004, noisy=0.4989
+Epoch 62/99 noise=2000 f=-0.7624 g=0.3515 h=17.5325
+  Test Acc:  69.75%
+  Train Acc: 75.06%
+  Val Acc:   68.30%
+  mean importance=0.5000, clean=0.5004, noisy=0.4989
+Epoch 63/99 noise=2000 f=-1.0951 g=0.3628 h=33.8289
+  Test Acc:  69.50%
+  Train Acc: 75.01%
+  Val Acc:   67.50%
+  mean importance=0.5000, clean=0.5004, noisy=0.4989
+Epoch 64/99 noise=2000 f=-0.6401 g=0.2755 h=16.9065
+  Test Acc:  70.60%
+  Train Acc: 76.10%
+  Val Acc:   68.35%
+  mean importance=0.5000, clean=0.5004, noisy=0.4989
+Epoch 65/99 noise=2000 f=-0.9013 g=0.2718 h=30.4468
+  Test Acc:  70.85%
+  Train Acc: 75.78%
+  Val Acc:   69.40%
+  mean importance=0.5000, clean=0.5003, noisy=0.4990
+Epoch 66/99 noise=2000 f=-0.9933 g=0.3356 h=16.6220
+  Test Acc:  69.90%
+  Train Acc: 75.21%
+  Val Acc:   68.40%
+  mean importance=0.5000, clean=0.5003, noisy=0.4990
+Epoch 67/99 noise=2000 f=-1.1245 g=0.3221 h=18.9733
+  Test Acc:  69.10%
+  Train Acc: 75.38%
+  Val Acc:   68.10%
+  mean importance=0.5000, clean=0.5003, noisy=0.4990
+Epoch 68/99 noise=2000 f=-0.9298 g=0.2869 h=20.6959
+  Test Acc:  67.75%
+  Train Acc: 74.60%
+  Val Acc:   68.05%
+  mean importance=0.5000, clean=0.5003, noisy=0.4991
+Epoch 69/99 noise=2000 f=-0.7520 g=0.2938 h=28.3005
+  Test Acc:  68.85%
+  Train Acc: 74.81%
+  Val Acc:   67.95%
+  mean importance=0.5000, clean=0.5003, noisy=0.4991
+Epoch 70/99 noise=2000 f=-1.0113 g=0.3065 h=15.9497
+  Test Acc:  69.80%
+  Train Acc: 74.91%
+  Val Acc:   68.55%
+  mean importance=0.5000, clean=0.5003, noisy=0.4991
+Epoch 71/99 noise=2000 f=-0.9432 g=0.3205 h=39.5265
+  Test Acc:  68.50%
+  Train Acc: 74.55%
+  Val Acc:   68.00%
+  mean importance=0.5000, clean=0.5003, noisy=0.4992
+Epoch 72/99 noise=2000 f=-0.9846 g=0.2532 h=32.4963
+  Test Acc:  69.65%
+  Train Acc: 75.05%
+  Val Acc:   69.05%
+  mean importance=0.5000, clean=0.5003, noisy=0.4992
+Epoch 73/99 noise=2000 f=-1.2977 g=0.2644 h=47.2430
+  Test Acc:  67.90%
+  Train Acc: 74.97%
+  Val Acc:   67.95%
+  mean importance=0.5000, clean=0.5003, noisy=0.4992
+Epoch 74/99 noise=2000 f=-0.9745 g=0.2481 h=17.8426
+  Test Acc:  69.95%
+  Train Acc: 75.39%
+  Val Acc:   68.80%
+  mean importance=0.5000, clean=0.5003, noisy=0.4992
+Epoch 75/99 noise=2000 f=-0.6204 g=0.3274 h=32.6796
+  Test Acc:  67.90%
+  Train Acc: 74.84%
+  Val Acc:   68.40%
+  mean importance=0.5000, clean=0.5003, noisy=0.4992
+Epoch 76/99 noise=2000 f=-0.9195 g=0.2769 h=22.9064
+  Test Acc:  69.15%
+  Train Acc: 74.94%
+  Val Acc:   68.65%
+  mean importance=0.5000, clean=0.5002, noisy=0.4993
+Epoch 77/99 noise=2000 f=-0.3188 g=0.2583 h=19.7478
+  Test Acc:  69.90%
+  Train Acc: 75.14%
+  Val Acc:   68.65%
+  mean importance=0.5000, clean=0.5002, noisy=0.4993
+Epoch 78/99 noise=2000 f=-0.8443 g=0.2564 h=30.2527
+  Test Acc:  69.25%
+  Train Acc: 74.94%
+  Val Acc:   69.05%
+  mean importance=0.5000, clean=0.5002, noisy=0.4993
+Epoch 79/99 noise=2000 f=-0.6647 g=0.3117 h=36.1107
+  Test Acc:  67.40%
+  Train Acc: 74.70%
+  Val Acc:   66.80%
+  mean importance=0.5000, clean=0.5002, noisy=0.4993
+Epoch 80/99 noise=2000 f=-0.4243 g=0.2323 h=35.5432
+  Test Acc:  69.10%
+  Train Acc: 75.00%
+  Val Acc:   68.35%
+  mean importance=0.5000, clean=0.5002, noisy=0.4994
+Epoch 81/99 noise=2000 f=-0.5153 g=0.2428 h=22.0256
+  Test Acc:  68.45%
+  Train Acc: 75.00%
+  Val Acc:   66.70%
+  mean importance=0.5000, clean=0.5002, noisy=0.4994
+Epoch 82/99 noise=2000 f=-0.6220 g=0.2624 h=30.4008
+  Test Acc:  68.80%
+  Train Acc: 74.89%
+  Val Acc:   67.65%
+  mean importance=0.5000, clean=0.5002, noisy=0.4994
+Epoch 83/99 noise=2000 f=-0.7965 g=0.2826 h=24.7606
+  Test Acc:  68.55%
+  Train Acc: 74.86%
+  Val Acc:   66.90%
+  mean importance=0.5000, clean=0.5002, noisy=0.4994
+Epoch 84/99 noise=2000 f=-0.6649 g=0.2344 h=16.1022
+  Test Acc:  67.75%
+  Train Acc: 74.72%
+  Val Acc:   67.25%
+  mean importance=0.5000, clean=0.5002, noisy=0.4994
+Epoch 85/99 noise=2000 f=-0.8188 g=0.2594 h=23.0277
+  Test Acc:  67.90%
+  Train Acc: 74.72%
+  Val Acc:   66.70%
+  mean importance=0.5000, clean=0.5002, noisy=0.4994
+Epoch 86/99 noise=2000 f=-0.8946 g=0.2579 h=34.5996
+  Test Acc:  68.50%
+  Train Acc: 74.91%
+  Val Acc:   67.85%
+  mean importance=0.5000, clean=0.5002, noisy=0.4994
+Epoch 87/99 noise=2000 f=-0.8509 g=0.2372 h=59.2835
+  Test Acc:  68.65%
+  Train Acc: 74.92%
+  Val Acc:   67.70%
+  mean importance=0.5000, clean=0.5002, noisy=0.4994
+Epoch 88/99 noise=2000 f=-0.8171 g=0.2425 h=48.8110
+  Test Acc:  69.20%
+  Train Acc: 74.83%
+  Val Acc:   67.80%
+  mean importance=0.5000, clean=0.5002, noisy=0.4994
+Epoch 89/99 noise=2000 f=-0.9148 g=0.2753 h=29.0133
+  Test Acc:  69.15%
+  Train Acc: 75.03%
+  Val Acc:   68.30%
+  mean importance=0.5000, clean=0.5002, noisy=0.4994
+Epoch 90/99 noise=2000 f=-1.2278 g=0.2549 h=60.1032
+  Test Acc:  67.75%
+  Train Acc: 74.80%
+  Val Acc:   66.65%
+  mean importance=0.5000, clean=0.5002, noisy=0.4995
+Epoch 91/99 noise=2000 f=-0.3760 g=0.2554 h=82.3858
+  Test Acc:  69.15%
+  Train Acc: 75.04%
+  Val Acc:   67.70%
+  mean importance=0.5000, clean=0.5002, noisy=0.4995
+Epoch 92/99 noise=2000 f=-0.6279 g=0.2569 h=60.8940
+  Test Acc:  68.75%
+  Train Acc: 74.83%
+  Val Acc:   67.40%
+  mean importance=0.5000, clean=0.5002, noisy=0.4995
+Epoch 93/99 noise=2000 f=-0.7013 g=0.2465 h=48.1951
+  Test Acc:  67.85%
+  Train Acc: 74.83%
+  Val Acc:   68.00%
+  mean importance=0.5000, clean=0.5002, noisy=0.4995
+Epoch 94/99 noise=2000 f=-0.7199 g=0.2685 h=79.4110
+  Test Acc:  69.05%
+  Train Acc: 74.92%
+  Val Acc:   67.60%
+  mean importance=0.5000, clean=0.5002, noisy=0.4995
+Epoch 95/99 noise=2000 f=-0.8340 g=0.2545 h=40.8528
+  Test Acc:  68.45%
+  Train Acc: 74.64%
+  Val Acc:   68.00%
+  mean importance=0.5000, clean=0.5002, noisy=0.4995
+Epoch 96/99 noise=2000 f=-1.2494 g=0.2216 h=55.6253
+  Test Acc:  69.05%
+  Train Acc: 75.00%
+  Val Acc:   68.95%
+  mean importance=0.5000, clean=0.5002, noisy=0.4995
+Epoch 97/99 noise=2000 f=-0.8584 g=0.2568 h=56.6923
+  Test Acc:  67.95%
+  Train Acc: 74.86%
+  Val Acc:   68.45%
+  mean importance=0.5000, clean=0.5002, noisy=0.4995
+Epoch 98/99 noise=2000 f=-0.7012 g=0.2295 h=29.8025
+  Test Acc:  68.95%
+  Train Acc: 74.99%
+  Val Acc:   68.05%
+  mean importance=0.5000, clean=0.5002, noisy=0.4995
+Epoch 99/99 noise=2000 f=-0.9943 g=0.2334 h=40.7409
+  Test Acc:  69.55%
+  Train Acc: 75.11%
+  Val Acc:   68.35%
+  mean importance=0.5000, clean=0.5002, noisy=0.4995
+
+
+
+  ==========================================================
+  5, approxGrad n=10
+  Loaded 8000 training images, 2000 validation images.
+Injected noise into 2000 training labels.
+--- Skipping model pretraining (no warm start) ---
+--- Skipping importance warm start (uniform 0.5 weights) ---
+--- Starting Bilevel Training ---
+Epoch 0/99 noise=2000 f=0.6759 g=0.6685 h=0.0321
+  Test Acc:  55.95%
+  Train Acc: 56.83%
+  Val Acc:   54.85%
+  mean importance=0.5000, clean=0.5000, noisy=0.5000
+Epoch 1/99 noise=2000 f=0.6598 g=0.6679 h=0.1375
+  Test Acc:  61.35%
+  Train Acc: 61.29%
+  Val Acc:   60.95%
+  mean importance=0.5000, clean=0.5000, noisy=0.5000
+Epoch 2/99 noise=2000 f=0.6276 g=0.6239 h=0.2436
+  Test Acc:  62.80%
+  Train Acc: 65.28%
+  Val Acc:   65.10%
+  mean importance=0.5000, clean=0.5000, noisy=0.5000
+Epoch 3/99 noise=2000 f=0.6519 g=0.6624 h=0.1702
+  Test Acc:  66.40%
+  Train Acc: 68.29%
+  Val Acc:   67.50%
+  mean importance=0.5000, clean=0.5000, noisy=0.5000
+Epoch 4/99 noise=2000 f=0.6423 g=0.6447 h=0.1646
+  Test Acc:  65.50%
+  Train Acc: 64.10%
+  Val Acc:   63.95%
+  mean importance=0.5000, clean=0.5000, noisy=0.5000
+Epoch 5/99 noise=2000 f=0.6139 g=0.6245 h=0.6701
+  Test Acc:  68.20%
+  Train Acc: 68.65%
+  Val Acc:   68.15%
+  mean importance=0.5000, clean=0.5001, noisy=0.4998
+Epoch 6/99 noise=2000 f=0.6421 g=0.6259 h=0.9001
+  Test Acc:  68.50%
+  Train Acc: 69.00%
+  Val Acc:   68.15%
+  mean importance=0.5000, clean=0.5001, noisy=0.4996
+Epoch 7/99 noise=2000 f=0.6097 g=0.6001 h=0.3724
+  Test Acc:  68.45%
+  Train Acc: 68.75%
+  Val Acc:   65.95%
+  mean importance=0.5000, clean=0.5002, noisy=0.4993
+Epoch 8/99 noise=2000 f=0.6397 g=0.6422 h=0.2994
+  Test Acc:  69.10%
+  Train Acc: 67.94%
+  Val Acc:   68.35%
+  mean importance=0.5000, clean=0.5003, noisy=0.4991
+Epoch 9/99 noise=2000 f=0.6337 g=0.5990 h=0.7763
+  Test Acc:  67.50%
+  Train Acc: 67.78%
+  Val Acc:   66.15%
+  mean importance=0.5000, clean=0.5003, noisy=0.4990
+Epoch 10/99 noise=2000 f=0.6023 g=0.5789 h=1.1328
+  Test Acc:  68.10%
+  Train Acc: 68.80%
+  Val Acc:   66.00%
+  mean importance=0.5000, clean=0.5003, noisy=0.4990
+Epoch 11/99 noise=2000 f=0.6336 g=0.6131 h=0.3731
+  Test Acc:  69.50%
+  Train Acc: 70.83%
+  Val Acc:   70.10%
+  mean importance=0.5000, clean=0.5004, noisy=0.4988
+Epoch 12/99 noise=2000 f=0.5927 g=0.5658 h=0.6319
+  Test Acc:  71.80%
+  Train Acc: 72.90%
+  Val Acc:   72.60%
+  mean importance=0.5000, clean=0.5004, noisy=0.4987
+Epoch 13/99 noise=2000 f=0.5812 g=0.5706 h=1.9213
+  Test Acc:  70.55%
+  Train Acc: 73.49%
+  Val Acc:   70.60%
+  mean importance=0.5000, clean=0.5003, noisy=0.4990
+Epoch 14/99 noise=2000 f=0.5614 g=0.5529 h=1.7630
+  Test Acc:  72.95%
+  Train Acc: 73.94%
+  Val Acc:   73.25%
+  mean importance=0.5000, clean=0.5003, noisy=0.4991
+Epoch 15/99 noise=2000 f=0.5789 g=0.5767 h=1.0291
+  Test Acc:  67.15%
+  Train Acc: 69.31%
+  Val Acc:   68.35%
+  mean importance=0.5000, clean=0.5003, noisy=0.4990
+Epoch 16/99 noise=2000 f=0.5905 g=0.5658 h=2.1439
+  Test Acc:  71.45%
+  Train Acc: 71.64%
+  Val Acc:   70.85%
+  mean importance=0.5000, clean=0.5003, noisy=0.4991
+Epoch 17/99 noise=2000 f=0.6131 g=0.5887 h=1.8188
+  Test Acc:  72.00%
+  Train Acc: 71.53%
+  Val Acc:   67.90%
+  mean importance=0.5000, clean=0.5003, noisy=0.4992
+Epoch 18/99 noise=2000 f=0.5784 g=0.5479 h=2.2449
+  Test Acc:  73.00%
+  Train Acc: 74.53%
+  Val Acc:   74.10%
+  mean importance=0.5000, clean=0.5004, noisy=0.4989
+Epoch 19/99 noise=2000 f=0.6067 g=0.5791 h=0.8082
+  Test Acc:  72.50%
+  Train Acc: 73.11%
+  Val Acc:   71.30%
+  mean importance=0.5000, clean=0.5004, noisy=0.4989
+Epoch 20/99 noise=2000 f=0.5905 g=0.5882 h=0.3421
+  Test Acc:  75.90%
+  Train Acc: 76.95%
+  Val Acc:   74.60%
+  mean importance=0.5000, clean=0.5004, noisy=0.4989
+Epoch 21/99 noise=2000 f=0.5747 g=0.5950 h=0.3012
+  Test Acc:  74.15%
+  Train Acc: 76.30%
+  Val Acc:   74.55%
+  mean importance=0.5000, clean=0.5004, noisy=0.4987
+Epoch 22/99 noise=2000 f=0.5457 g=0.5617 h=0.4165
+  Test Acc:  74.10%
+  Train Acc: 75.89%
+  Val Acc:   74.05%
+  mean importance=0.5000, clean=0.5005, noisy=0.4985
+Epoch 23/99 noise=2000 f=0.5717 g=0.5782 h=0.4139
+  Test Acc:  76.00%
+  Train Acc: 77.21%
+  Val Acc:   75.80%
+  mean importance=0.5000, clean=0.5005, noisy=0.4984
+Epoch 24/99 noise=2000 f=0.6065 g=0.5908 h=0.4519
+  Test Acc:  74.65%
+  Train Acc: 77.20%
+  Val Acc:   74.15%
+  mean importance=0.5000, clean=0.5006, noisy=0.4983
+Epoch 25/99 noise=2000 f=0.5912 g=0.5710 h=0.3311
+  Test Acc:  73.65%
+  Train Acc: 76.85%
+  Val Acc:   73.30%
+  mean importance=0.5000, clean=0.5006, noisy=0.4981
+Epoch 26/99 noise=2000 f=0.5755 g=0.5559 h=0.5936
+  Test Acc:  75.85%
+  Train Acc: 77.47%
+  Val Acc:   74.05%
+  mean importance=0.5000, clean=0.5007, noisy=0.4980
+Epoch 27/99 noise=2000 f=0.5875 g=0.5363 h=0.6729
+  Test Acc:  74.90%
+  Train Acc: 77.15%
+  Val Acc:   74.45%
+  mean importance=0.5000, clean=0.5007, noisy=0.4980
+Epoch 28/99 noise=2000 f=0.5885 g=0.5502 h=0.5705
+  Test Acc:  73.00%
+  Train Acc: 76.11%
+  Val Acc:   73.45%
+  mean importance=0.5000, clean=0.5007, noisy=0.4979
+Epoch 29/99 noise=2000 f=0.6213 g=0.5201 h=0.5681
+  Test Acc:  74.10%
+  Train Acc: 78.22%
+  Val Acc:   73.90%
+  mean importance=0.5000, clean=0.5007, noisy=0.4979
+Epoch 30/99 noise=2000 f=0.6126 g=0.5209 h=0.7997
+  Test Acc:  72.10%
+  Train Acc: 77.15%
+  Val Acc:   73.65%
+  mean importance=0.5000, clean=0.5007, noisy=0.4979
+Epoch 31/99 noise=2000 f=0.5724 g=0.4715 h=1.6428
+  Test Acc:  74.35%
+  Train Acc: 78.05%
+  Val Acc:   74.80%
+  mean importance=0.5000, clean=0.5007, noisy=0.4979
+Epoch 32/99 noise=2000 f=0.5782 g=0.5013 h=0.9322
+  Test Acc:  72.80%
+  Train Acc: 77.29%
+  Val Acc:   73.00%
+  mean importance=0.5000, clean=0.5007, noisy=0.4980
+Epoch 33/99 noise=2000 f=0.5956 g=0.5106 h=0.9517
+  Test Acc:  73.55%
+  Train Acc: 77.97%
+  Val Acc:   74.00%
+  mean importance=0.5000, clean=0.5007, noisy=0.4980
+Epoch 34/99 noise=2000 f=0.6045 g=0.4847 h=0.9876
+  Test Acc:  71.70%
+  Train Acc: 76.66%
+  Val Acc:   73.45%
+  mean importance=0.5000, clean=0.5006, noisy=0.4981
+Epoch 35/99 noise=2000 f=0.5696 g=0.5326 h=1.4250
+  Test Acc:  71.40%
+  Train Acc: 76.84%
+  Val Acc:   72.35%
+  mean importance=0.5000, clean=0.5006, noisy=0.4981
+Epoch 36/99 noise=2000 f=0.6197 g=0.5077 h=1.4494
+  Test Acc:  72.50%
+  Train Acc: 77.08%
+  Val Acc:   71.20%
+  mean importance=0.5000, clean=0.5006, noisy=0.4982
+Epoch 37/99 noise=2000 f=0.6279 g=0.4793 h=1.1299
+  Test Acc:  72.90%
+  Train Acc: 77.20%
+  Val Acc:   71.50%
+  mean importance=0.5000, clean=0.5006, noisy=0.4983
+Epoch 38/99 noise=2000 f=0.6413 g=0.4481 h=1.5552
+  Test Acc:  72.95%
+  Train Acc: 77.34%
+  Val Acc:   73.35%
+  mean importance=0.5000, clean=0.5005, noisy=0.4984
+Epoch 39/99 noise=2000 f=0.6298 g=0.4499 h=1.3772
+  Test Acc:  72.15%
+  Train Acc: 77.49%
+  Val Acc:   71.85%
+  mean importance=0.5000, clean=0.5005, noisy=0.4985
+Epoch 40/99 noise=2000 f=0.5722 g=0.4871 h=1.2530
+  Test Acc:  72.85%
+  Train Acc: 77.85%
+  Val Acc:   72.00%
+  mean importance=0.5000, clean=0.5005, noisy=0.4986
+Epoch 41/99 noise=2000 f=0.6305 g=0.4781 h=1.5551
+  Test Acc:  69.55%
+  Train Acc: 76.62%
+  Val Acc:   70.05%
+  mean importance=0.5000, clean=0.5004, noisy=0.4987
+Epoch 42/99 noise=2000 f=0.6057 g=0.4135 h=2.6576
+  Test Acc:  72.55%
+  Train Acc: 77.28%
+  Val Acc:   72.95%
+  mean importance=0.5000, clean=0.5004, noisy=0.4988
+Epoch 43/99 noise=2000 f=0.6496 g=0.4325 h=3.5869
+  Test Acc:  71.95%
+  Train Acc: 77.06%
+  Val Acc:   71.70%
+  mean importance=0.5000, clean=0.5004, noisy=0.4989
+Epoch 44/99 noise=2000 f=0.6305 g=0.4600 h=3.9036
+  Test Acc:  70.40%
+  Train Acc: 75.79%
+  Val Acc:   70.25%
+  mean importance=0.5000, clean=0.5003, noisy=0.4990
+Epoch 45/99 noise=2000 f=0.6358 g=0.4117 h=3.9809
+  Test Acc:  72.70%
+  Train Acc: 77.31%
+  Val Acc:   71.35%
+  mean importance=0.5000, clean=0.5003, noisy=0.4991
+Epoch 46/99 noise=2000 f=0.5894 g=0.4326 h=4.4830
+  Test Acc:  72.90%
+  Train Acc: 77.39%
+  Val Acc:   72.30%
+  mean importance=0.5000, clean=0.5003, noisy=0.4992
+Epoch 47/99 noise=2000 f=0.8092 g=0.4140 h=8.1025
+  Test Acc:  70.30%
+  Train Acc: 75.81%
+  Val Acc:   70.30%
+  mean importance=0.5000, clean=0.5002, noisy=0.4993
+Epoch 48/99 noise=2000 f=0.6939 g=0.4139 h=10.4611
+  Test Acc:  71.10%
+  Train Acc: 76.12%
+  Val Acc:   70.30%
+  mean importance=0.5000, clean=0.5002, noisy=0.4994
+Epoch 49/99 noise=2000 f=0.6557 g=0.3865 h=9.3499
+  Test Acc:  71.85%
+  Train Acc: 76.25%
+  Val Acc:   69.55%
+  mean importance=0.5000, clean=0.5002, noisy=0.4995
+Epoch 50/99 noise=2000 f=0.7032 g=0.3961 h=7.3113
+  Test Acc:  70.75%
+  Train Acc: 76.12%
+  Val Acc:   69.70%
+  mean importance=0.5000, clean=0.5001, noisy=0.4996
+Epoch 51/99 noise=2000 f=0.7105 g=0.3948 h=6.7711
+  Test Acc:  71.35%
+  Train Acc: 75.88%
+  Val Acc:   69.00%
+  mean importance=0.5000, clean=0.5001, noisy=0.4996
+Epoch 52/99 noise=2000 f=0.7267 g=0.4082 h=9.9462
+  Test Acc:  71.70%
+  Train Acc: 76.31%
+  Val Acc:   71.00%
+  mean importance=0.5000, clean=0.5001, noisy=0.4997
+Epoch 53/99 noise=2000 f=0.7516 g=0.3814 h=9.9459
+  Test Acc:  72.60%
+  Train Acc: 77.20%
+  Val Acc:   72.60%
+  mean importance=0.5000, clean=0.5001, noisy=0.4998
+Epoch 54/99 noise=2000 f=0.7251 g=0.3718 h=9.5055
+  Test Acc:  70.75%
+  Train Acc: 75.59%
+  Val Acc:   70.10%
+  mean importance=0.5000, clean=0.5001, noisy=0.4998
+Epoch 55/99 noise=2000 f=0.8068 g=0.2908 h=7.6891
+  Test Acc:  71.25%
+  Train Acc: 76.14%
+  Val Acc:   70.45%
+  mean importance=0.5000, clean=0.5000, noisy=0.4999
+Epoch 56/99 noise=2000 f=0.7174 g=0.3652 h=9.8698
+  Test Acc:  71.50%
+  Train Acc: 76.54%
+  Val Acc:   69.75%
+  mean importance=0.5000, clean=0.5000, noisy=0.5000
+Epoch 57/99 noise=2000 f=0.7571 g=0.3563 h=12.6187
+  Test Acc:  71.05%
+  Train Acc: 76.05%
+  Val Acc:   69.85%
+  mean importance=0.5000, clean=0.5000, noisy=0.5001
+Epoch 58/99 noise=2000 f=0.7346 g=0.3542 h=14.7259
+  Test Acc:  70.45%
+  Train Acc: 75.81%
+  Val Acc:   69.95%
+  mean importance=0.5000, clean=0.4999, noisy=0.5002
+Epoch 59/99 noise=2000 f=0.7937 g=0.2971 h=11.8665
+  Test Acc:  71.90%
+  Train Acc: 76.35%
+  Val Acc:   69.65%
+  mean importance=0.5000, clean=0.4999, noisy=0.5002
+Epoch 60/99 noise=2000 f=0.8020 g=0.3515 h=13.1815
+  Test Acc:  71.45%
+  Train Acc: 75.91%
+  Val Acc:   70.80%
+  mean importance=0.5000, clean=0.4999, noisy=0.5002
+Epoch 61/99 noise=2000 f=0.8105 g=0.3627 h=15.7295
+  Test Acc:  70.80%
+  Train Acc: 75.91%
+  Val Acc:   69.90%
+  mean importance=0.5000, clean=0.4999, noisy=0.5003
+Epoch 62/99 noise=2000 f=0.8619 g=0.3486 h=10.8968
+  Test Acc:  69.30%
+  Train Acc: 75.64%
+  Val Acc:   69.30%
+  mean importance=0.5000, clean=0.4999, noisy=0.5003
+Epoch 63/99 noise=2000 f=0.8249 g=0.3446 h=20.2958
+  Test Acc:  70.25%
+  Train Acc: 75.81%
+  Val Acc:   68.40%
+  mean importance=0.5000, clean=0.4999, noisy=0.5004
+Epoch 64/99 noise=2000 f=0.8017 g=0.3725 h=18.7188
+  Test Acc:  71.30%
+  Train Acc: 76.00%
+  Val Acc:   69.00%
+  mean importance=0.5000, clean=0.4999, noisy=0.5004
+Epoch 65/99 noise=2000 f=0.8556 g=0.3185 h=18.7835
+  Test Acc:  70.25%
+  Train Acc: 75.91%
+  Val Acc:   69.00%
+  mean importance=0.5000, clean=0.4998, noisy=0.5005
+Epoch 66/99 noise=2000 f=0.8167 g=0.3239 h=20.0073
+  Test Acc:  70.00%
+  Train Acc: 75.39%
+  Val Acc:   68.00%
+  mean importance=0.5000, clean=0.4998, noisy=0.5005
+Epoch 67/99 noise=2000 f=0.7855 g=0.3358 h=18.3893
+  Test Acc:  70.80%
+  Train Acc: 75.75%
+  Val Acc:   69.20%
+  mean importance=0.5000, clean=0.4998, noisy=0.5006
+Epoch 68/99 noise=2000 f=0.8792 g=0.3082 h=16.4802
+  Test Acc:  70.95%
+  Train Acc: 75.79%
+  Val Acc:   69.65%
+  mean importance=0.5000, clean=0.4998, noisy=0.5006
+Epoch 69/99 noise=2000 f=0.8548 g=0.3286 h=20.7283
+  Test Acc:  70.45%
+  Train Acc: 75.64%
+  Val Acc:   68.00%
+  mean importance=0.5000, clean=0.4998, noisy=0.5006
+Epoch 70/99 noise=2000 f=0.9237 g=0.3349 h=18.1485
+  Test Acc:  69.40%
+  Train Acc: 75.58%
+  Val Acc:   68.30%
+  mean importance=0.5000, clean=0.4998, noisy=0.5006
+Epoch 71/99 noise=2000 f=0.7471 g=0.3522 h=16.1948
+  Test Acc:  69.95%
+  Train Acc: 75.67%
+  Val Acc:   68.70%
+  mean importance=0.5000, clean=0.4998, noisy=0.5007
+Epoch 72/99 noise=2000 f=0.7576 g=0.2955 h=19.6742
+  Test Acc:  70.05%
+  Train Acc: 75.59%
+  Val Acc:   69.30%
+  mean importance=0.5000, clean=0.4998, noisy=0.5007
+Epoch 73/99 noise=2000 f=0.7693 g=0.2962 h=27.6312
+  Test Acc:  69.70%
+  Train Acc: 75.49%
+  Val Acc:   68.70%
+  mean importance=0.5000, clean=0.4998, noisy=0.5007
+Epoch 74/99 noise=2000 f=0.9509 g=0.3056 h=102.9306
+  Test Acc:  70.25%
+  Train Acc: 75.45%
+  Val Acc:   68.35%
+  mean importance=0.5000, clean=0.4998, noisy=0.5007
+Epoch 75/99 noise=2000 f=0.8341 g=0.2944 h=16.9187
+  Test Acc:  69.70%
+  Train Acc: 75.33%
+  Val Acc:   68.15%
+  mean importance=0.5000, clean=0.4997, noisy=0.5008
+Epoch 76/99 noise=2000 f=0.9482 g=0.3014 h=20.8271
+  Test Acc:  69.85%
+  Train Acc: 75.49%
+  Val Acc:   69.85%
+  mean importance=0.5000, clean=0.4997, noisy=0.5008
+Epoch 77/99 noise=2000 f=0.8597 g=0.2761 h=13.3682
+  Test Acc:  69.85%
+  Train Acc: 75.35%
+  Val Acc:   68.75%
+  mean importance=0.5000, clean=0.4997, noisy=0.5008
+Epoch 78/99 noise=2000 f=0.8486 g=0.2544 h=54.5212
+  Test Acc:  70.05%
+  Train Acc: 75.38%
+  Val Acc:   68.85%
+  mean importance=0.5000, clean=0.4997, noisy=0.5009
+Epoch 79/99 noise=2000 f=0.9108 g=0.2985 h=23.6240
+  Test Acc:  70.15%
+  Train Acc: 75.42%
+  Val Acc:   68.90%
+  mean importance=0.5000, clean=0.4997, noisy=0.5009
+Epoch 80/99 noise=2000 f=0.9533 g=0.3143 h=28.2298
+  Test Acc:  70.05%
+  Train Acc: 75.55%
+  Val Acc:   69.25%
+  mean importance=0.5000, clean=0.4997, noisy=0.5009
+Epoch 81/99 noise=2000 f=0.9277 g=0.2999 h=22.9933
+  Test Acc:  69.20%
+  Train Acc: 75.42%
+  Val Acc:   68.55%
+  mean importance=0.5000, clean=0.4997, noisy=0.5009
+Epoch 82/99 noise=2000 f=0.9456 g=0.2986 h=22.5748
+  Test Acc:  69.75%
+  Train Acc: 75.22%
+  Val Acc:   68.35%
+  mean importance=0.5000, clean=0.4997, noisy=0.5009
+Epoch 83/99 noise=2000 f=0.9442 g=0.2907 h=22.5416
+  Test Acc:  69.40%
+  Train Acc: 75.14%
+  Val Acc:   68.70%
+  mean importance=0.5000, clean=0.4997, noisy=0.5009
+Epoch 84/99 noise=2000 f=1.0111 g=0.3070 h=26.9702
+  Test Acc:  70.45%
+  Train Acc: 75.31%
+  Val Acc:   68.80%
+  mean importance=0.5000, clean=0.4997, noisy=0.5009
+Epoch 85/99 noise=2000 f=0.9472 g=0.2818 h=24.1991
+  Test Acc:  69.25%
+  Train Acc: 75.06%
+  Val Acc:   68.85%
+  mean importance=0.5000, clean=0.4997, noisy=0.5009
+Epoch 86/99 noise=2000 f=0.9258 g=0.2874 h=20.6690
+  Test Acc:  70.20%
+  Train Acc: 75.24%
+  Val Acc:   68.80%
+  mean importance=0.5000, clean=0.4997, noisy=0.5009
+Epoch 87/99 noise=2000 f=0.9354 g=0.2731 h=17.1307
+  Test Acc:  69.90%
+  Train Acc: 75.01%
+  Val Acc:   69.00%
+  mean importance=0.5000, clean=0.4997, noisy=0.5010
+Epoch 88/99 noise=2000 f=0.9894 g=0.2909 h=22.3559
+  Test Acc:  69.45%
+  Train Acc: 75.08%
+  Val Acc:   68.90%
+  mean importance=0.5000, clean=0.4997, noisy=0.5010
+Epoch 89/99 noise=2000 f=0.8961 g=0.2760 h=23.4356
+  Test Acc:  69.55%
+  Train Acc: 75.00%
+  Val Acc:   68.70%
+  mean importance=0.5000, clean=0.4997, noisy=0.5010
+Epoch 90/99 noise=2000 f=0.9490 g=0.2489 h=18.3235
+  Test Acc:  69.50%
+  Train Acc: 75.01%
+  Val Acc:   68.75%
+  mean importance=0.5000, clean=0.4997, noisy=0.5010
+Epoch 91/99 noise=2000 f=0.9204 g=0.2824 h=31.2990
+  Test Acc:  68.95%
+  Train Acc: 75.17%
+  Val Acc:   69.60%
+  mean importance=0.5000, clean=0.4997, noisy=0.5010
+Epoch 92/99 noise=2000 f=0.9864 g=0.2678 h=16.1939
+  Test Acc:  69.75%
+  Train Acc: 75.20%
+  Val Acc:   68.70%
+  mean importance=0.5000, clean=0.4997, noisy=0.5010
+Epoch 93/99 noise=2000 f=0.9406 g=0.2522 h=24.7641
+  Test Acc:  69.00%
+  Train Acc: 75.01%
+  Val Acc:   69.30%
+  mean importance=0.5000, clean=0.4997, noisy=0.5010
+Epoch 94/99 noise=2000 f=0.9902 g=0.2514 h=43.9090
+  Test Acc:  70.35%
+  Train Acc: 75.04%
+  Val Acc:   68.40%
+  mean importance=0.5000, clean=0.4997, noisy=0.5010
+Epoch 95/99 noise=2000 f=0.8711 g=0.2933 h=33.4443
+  Test Acc:  68.95%
+  Train Acc: 75.05%
+  Val Acc:   68.05%
+  mean importance=0.5000, clean=0.4997, noisy=0.5010
+Epoch 96/99 noise=2000 f=0.9128 g=0.2676 h=22.0521
+  Test Acc:  69.60%
+  Train Acc: 75.09%
+  Val Acc:   68.90%
+  mean importance=0.5000, clean=0.4996, noisy=0.5011
+Epoch 97/99 noise=2000 f=1.0489 g=0.2850 h=29.4418
+  Test Acc:  69.45%
+  Train Acc: 75.15%
+  Val Acc:   68.70%
+  mean importance=0.5000, clean=0.4996, noisy=0.5011
+Epoch 98/99 noise=2000 f=0.9298 g=0.2680 h=33.0854
+  Test Acc:  69.50%
+  Train Acc: 75.14%
+  Val Acc:   68.60%
+  mean importance=0.5000, clean=0.4996, noisy=0.5011
+Epoch 99/99 noise=2000 f=0.9117 g=0.2574 h=26.0209
+  Test Acc:  69.45%
+  Train Acc: 75.34%
+  Val Acc:   69.05%
+  mean importance=0.5000, clean=0.4996, noisy=0.5011

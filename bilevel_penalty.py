@@ -75,7 +75,7 @@ class BilevelPenalty:
         g_val = self.g(x_ll, y_ll, idx_ll)
         dgdv = torch.autograd.grad(g_val, self.v, create_graph=True)
         return g_val, dgdv
-
+     # print w_i, might exploting and shrinking
     # ---------- Upper-level objective f_mia(u, v) ----------
 
     def f_mia(self, x_i_eval, y_i_eval, x_j_eval, y_j_eval):
@@ -107,12 +107,10 @@ class BilevelPenalty:
         s_j = ell1_j - ell0_j
 
         # margin: member − non-member
-        margin = s_i.mean() - s_j.mean()
-        topk = int(0.1 * margin.numel())
-        topk_vals, _ =torch.topk(margin,topk)
-        f_mia = F.relu(topk_vals).mean()
+        #margin = s_i.mean() - s_j.mean()
+        #f_mia = F.relu(margin)
 
-        return f_mia
+        return s_i.mean()   # try to run with the same setting Akshy paper. 
 
     # ---------- One bilevel update ----------
 

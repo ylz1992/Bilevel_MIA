@@ -1,0 +1,4 @@
+Running on device: cuda
+Loaded 40000 training images, 10000 validation images.
+Injected noise into 10000 training labels.
+--- Starting Pre-training m0 on Validation Set ---
